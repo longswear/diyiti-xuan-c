@@ -1064,10 +1064,10 @@ let autoOn = false, skipOn = false, cardOpen = false;
 let curLine = null;
 let curVoiceUrl = '';         // 当前台词对应的配音地址（无配音为空串）
 const frameEl = $('frame');
-let uiPaused = false, hiddenPaused = false;   // 弹窗打开 / 切后台时，暂停自动、快进与章节卡计时
+let uiPaused = false, hiddenPaused = false, orientPaused = false;   // 弹窗打开 / 切后台 / 手机竖屏旋转门：暂停自动、快进与章节卡计时
 let cardDeadline = 0, cardRemain = 3000;
 let _lastAutoSave = 0;
-function timerPaused(){ return uiPaused || hiddenPaused; }
+function timerPaused(){ return uiPaused || hiddenPaused || orientPaused; }
 
 function newState(){
   return {
@@ -1997,7 +1997,89 @@ function submitOmake(){
 /* ---------------------------------------------------------------
    16. 事件绑定
    --------------------------------------------------------------- */
+/* ---- v7：手机仅横屏 + PWA 安装 / Service Worker ---- */
+const orientMQ = (window.matchMedia ? window.matchMedia('(orientation: portrait) and (max-width: 920px) and (pointer: coarse)') : null);
+let _landscapeTried = false, deferredInstallPrompt = null;
+
+function syncOrientationGate(){
+  const locked = !!(orientMQ && orientMQ.matches);
+  const gate = $('rotateGate');
+  document.body.classList.toggle('rotate-locked', locked);
+  if (gate) gate.setAttribute('aria-hidden', locked ? 'false' : 'true');
+  if (locked === orientPaused) return;
+  orientPaused = locked;
+  syncTimerPause();                    // 暂停 / 恢复配音与自动、快进、章节卡计时
+  if (locked){
+    Audio.pause();                     // 竖屏时连 BGM / 音效一起静音
+  }else if (!document.hidden){
+    Audio.resume();
+  }
+}
+
+function lockLandscapeOnce(){
+  if (_landscapeTried || orientPaused) return;
+  try{
+    const touch = (navigator.maxTouchPoints || 0) > 0 || (window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
+    const phoneSized = Math.min(screen.width || 9999, screen.height || 9999) <= 640;
+    if (!touch || !phoneSized) return;
+    _landscapeTried = true;
+    const so = screen.orientation;
+    const lock = function(){
+      try{
+        const p = so && so.lock ? so.lock('landscape') : null;
+        if (p && p.catch) p.catch(function(){});
+      }catch(e){}
+    };
+    const standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+    if (document.fullscreenElement || standalone){ lock(); return; }
+    const el = document.documentElement;
+    if (el.requestFullscreen){
+      const p = el.requestFullscreen({ navigationUI: 'hide' });
+      if (p && p.then) p.then(lock).catch(function(){ lock(); });
+      else lock();
+    }else lock();
+  }catch(e){}
+}
+
+function isStandalonePWA(){
+  try{
+    if (navigator.standalone === true) return true;
+    if (!window.matchMedia) return false;
+    return window.matchMedia('(display-mode: standalone)').matches || window.matchMedia('(display-mode: fullscreen)').matches;
+  }catch(e){ return false; }
+}
+
+function refreshInstallUI(){
+  const btn = $('btnInstall');
+  if (!btn) return;
+  btn.hidden = !/^https?:$/i.test(location.protocol) || isStandalonePWA();
+}
+
+function promptPWAInstall(){
+  if (isStandalonePWA()) return;
+  if (deferredInstallPrompt){
+    const ev = deferredInstallPrompt;
+    deferredInstallPrompt = null;
+    try{
+      ev.prompt();
+      if (ev.userChoice && ev.userChoice.then) ev.userChoice.then(function(){ refreshInstallUI(); }).catch(function(){});
+    }catch(e){ openModal('modalInstall'); }
+  }else{
+    openModal('modalInstall');
+  }
+}
+
+function registerPWA(){
+  refreshInstallUI();
+  if ('serviceWorker' in navigator && /^https?:$/i.test(location.protocol)){
+    try{
+      navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(function(){});
+    }catch(e){}
+  }
+}
+
 function onAdvanceInput(){
+  if (orientPaused) return;
   if (!titleScreen.classList.contains('hidden')) return;
   if (!endingScreen.classList.contains('hidden') || !omakeScreen.classList.contains('hidden')) return;
   if (anyModalOpen()) return;
@@ -2018,6 +2100,25 @@ function trapTab(e){
 }
 
 function bindEvents(){
+  // v7：手机首次触摸标题页时尝试全屏并锁定横屏；安装入口与方向旋转门
+  const titleEl = $('titleScreen');
+  if (titleEl) titleEl.addEventListener('pointerdown', function(e){
+    if (e.target && e.target.closest && e.target.closest('#btnInstall')) return;
+    lockLandscapeOnce();
+  }, { passive: true });
+  const btnInstall = $('btnInstall');
+  if (btnInstall) btnInstall.addEventListener('click', function(e){ e.stopPropagation(); Audio.sfx('click'); promptPWAInstall(); });
+  const installClose = $('installClose');
+  if (installClose) installClose.addEventListener('click', function(){ closeModal('modalInstall'); });
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferredInstallPrompt = e; refreshInstallUI(); });
+  window.addEventListener('appinstalled', function(){ deferredInstallPrompt = null; refreshInstallUI(); });
+  if (orientMQ){
+    if (orientMQ.addEventListener) orientMQ.addEventListener('change', syncOrientationGate);
+    else if (orientMQ.addListener) orientMQ.addListener(syncOrientationGate);
+  }
+  window.addEventListener('orientationchange', function(){ setTimeout(syncOrientationGate, 90); });
+  window.addEventListener('resize', function(){ syncOrientationGate(); });
+
   // 标题菜单
   $('btnStart').addEventListener('click', function(){
     Audio.unlock(); Audio.sfx('select');
@@ -2170,6 +2271,7 @@ function bindEvents(){
 
   // 键盘
   window.addEventListener('keydown', function(e){
+    if (orientPaused) return;
     const key = e.key;
     const lb = $('cgLightbox');
     if (lb && !lb.classList.contains('hidden')){
@@ -2235,7 +2337,7 @@ function bindEvents(){
     }else{
       hiddenPaused = false;
       syncTimerPause();
-      Audio.resume();
+      if (!orientPaused) Audio.resume();
     }
   });
   window.addEventListener('pagehide', function(){
@@ -2254,8 +2356,10 @@ function bindEvents(){
   META.cgs['cg_title'] = 1;
   bgFront = elBgA;
   bindEvents();
+  syncOrientationGate();
   applyAudioSettings();
   Audio.setMood('warm');      // 预设标题曲：用户第一次点页面解锁音频后立刻有音乐
   refreshTitle();
+  registerPWA();
   console.log('《第一题选C》 ready · PROGRAM ops:', PROG.length, '· hearts max:', HEART_MAX);
 })();
