@@ -1,0 +1,3352 @@
+[
+ {
+  "n": 1,
+  "pc": 1,
+  "ch": "ch0",
+  "sid": "s:ch0:1lxwsjv:1",
+  "who": "",
+  "text": "二零二三年过年。我头一回上她家。",
+  "audio_id": "265",
+  "narr": true
+ },
+ {
+  "n": 2,
+  "pc": 2,
+  "ch": "ch0",
+  "sid": "s:ch0:lia1r7:1",
+  "who": "",
+  "text": "门是她妈开的。",
+  "audio_id": "266",
+  "narr": true
+ },
+ {
+  "n": 3,
+  "pc": 3,
+  "ch": "ch0",
+  "sid": "s:ch0:4rh19k:1",
+  "who": "阿姨",
+  "text": "你就是拿校服堵窗户那个吧？",
+  "audio_id": "162",
+  "narr": false
+ },
+ {
+  "n": 4,
+  "pc": 4,
+  "ch": "ch0",
+  "sid": "s:ch0:1vpejza:1",
+  "who": "阿姨",
+  "text": "喝我小米粥那个？",
+  "audio_id": "163",
+  "narr": false
+ },
+ {
+  "n": 5,
+  "pc": 5,
+  "ch": "ch0",
+  "sid": "s:ch0:tdi8fa:1",
+  "who": "曹宇航",
+  "text": "阿姨，都是。",
+  "audio_id": "3",
+  "narr": false
+ },
+ {
+  "n": 6,
+  "pc": 6,
+  "ch": "ch0",
+  "sid": "s:ch0:vjz8cw:1",
+  "who": "",
+  "text": "那顿饭我吃得特别老实。吃完，她妈转身进了里屋，从柜子最里头拽出来一个鼓鼓囊囊的塑料袋。",
+  "audio_id": "267",
+  "narr": true
+ },
+ {
+  "n": 7,
+  "pc": 8,
+  "ch": "ch0",
+  "sid": "s:ch0:ov08bg:1",
+  "who": "",
+  "text": "往茶几上一倒——全是纸。一张一张，全是考场名单。每一张上面，都有我的名字。",
+  "audio_id": "268",
+  "narr": true
+ },
+ {
+  "n": 8,
+  "pc": 9,
+  "ch": "ch0",
+  "sid": "s:ch0:ng0u3q:1",
+  "who": "曹宇航",
+  "text": "阿姨……您揭这个干啥？",
+  "audio_id": "4",
+  "narr": false
+ },
+ {
+  "n": 9,
+  "pc": 10,
+  "ch": "ch0",
+  "sid": "s:ch0:120m620:1",
+  "who": "",
+  "text": "她妈把屋门一关，往沙发上一坐。",
+  "audio_id": "269",
+  "narr": true
+ },
+ {
+  "n": 10,
+  "pc": 11,
+  "ch": "ch0",
+  "sid": "s:ch0:1mdol8q:1",
+  "who": "阿姨",
+  "text": "你先坐下。",
+  "audio_id": "164",
+  "narr": false
+ },
+ {
+  "n": 11,
+  "pc": 12,
+  "ch": "ch0",
+  "sid": "s:ch0:7p84j0:1",
+  "who": "阿姨",
+  "text": "你能不能别把我讲得跟个坏人似的？",
+  "audio_id": "165",
+  "narr": false
+ },
+ {
+  "n": 12,
+  "pc": 13,
+  "ch": "ch0",
+  "sid": "s:ch0:1r91lv:1",
+  "who": "曹宇航",
+  "text": "那您说，您为啥揭？",
+  "audio_id": "7",
+  "narr": false
+ },
+ {
+  "n": 13,
+  "pc": 14,
+  "ch": "ch0",
+  "sid": "s:ch0:1mvqyn:1",
+  "who": "阿姨",
+  "text": "你从头讲。讲到那儿，我再说。",
+  "audio_id": "166",
+  "narr": false
+ },
+ {
+  "n": 14,
+  "pc": 16,
+  "ch": "ch0",
+  "sid": "s:ch0:1mxvaxw:1",
+  "who": "",
+  "text": "行吧。那就从头讲。",
+  "audio_id": "270",
+  "narr": true
+ },
+ {
+  "n": 15,
+  "pc": 17,
+  "ch": "ch0",
+  "sid": "s:ch0:3ehian:1",
+  "who": "",
+  "text": "——我叫曹宇航。上高中那会儿，学习也就一般。全年级六百多人，我考六百一。",
+  "audio_id": "271",
+  "narr": true
+ },
+ {
+  "n": 16,
+  "pc": 19,
+  "ch": "ch1",
+  "sid": "s:ch1:3evha4:1",
+  "who": "",
+  "text": "我们学校考试，按名次分考场。只看上一回的总分，以前考得再好，都不算。",
+  "audio_id": "272",
+  "narr": true
+ },
+ {
+  "n": 17,
+  "pc": 20,
+  "ch": "ch1",
+  "sid": "s:ch1:tt25w0:1",
+  "who": "",
+  "text": "考得最好的三十个人，坐第一考场，在一楼。考得最差的，坐第二十一考场，在四楼。",
+  "audio_id": "273",
+  "narr": true
+ },
+ {
+  "n": 18,
+  "pc": 21,
+  "ch": "ch1",
+  "sid": "s:ch1:h3d517:1",
+  "who": "曹宇航",
+  "text": "我就一直在第二十一考场。",
+  "audio_id": "9",
+  "narr": false
+ },
+ {
+  "n": 19,
+  "pc": 22,
+  "ch": "ch1",
+  "sid": "s:ch1:dnjelp:1",
+  "who": "",
+  "text": "还有一条：没参加考试的，按零分算，也排到第二十一考场。",
+  "audio_id": "274",
+  "narr": true
+ },
+ {
+  "n": 20,
+  "pc": 23,
+  "ch": "ch1",
+  "sid": "s:ch1:1uzvsck:1",
+  "who": "",
+  "text": "——这条你们记着，后头有用。",
+  "audio_id": "275",
+  "narr": true
+ },
+ {
+  "n": 21,
+  "pc": 25,
+  "ch": "ch1",
+  "sid": "s:ch1:16v4yfp:1",
+  "who": "",
+  "text": "高一期中考试那天，我旁边来了个生人。是个女生，脸煞白，捂着肚子，眼圈还是红的。",
+  "audio_id": "276",
+  "narr": true
+ },
+ {
+  "n": 22,
+  "pc": 26,
+  "ch": "ch1",
+  "sid": "s:ch1:3nlg1:1",
+  "who": "范思琪",
+  "text": "……",
+  "audio_id": "",
+  "narr": false
+ },
+ {
+  "n": 23,
+  "pc": 27,
+  "ch": "ch1",
+  "sid": "s:ch1:1k8ebno:1",
+  "who": "",
+  "text": "我一看她那样，心里就有数了：这姑娘，指定是没考好。头一回来我们这屋，心里难受。",
+  "audio_id": "277",
+  "narr": true
+ },
+ {
+  "n": 24,
+  "pc": 28,
+  "ch": "ch1",
+  "sid": "s:ch1:hdumqv:1",
+  "who": "曹宇航",
+  "text": "我这人心眼好。",
+  "audio_id": "11",
+  "narr": false
+ },
+ {
+  "n": 25,
+  "pc": 29,
+  "ch": "ch1",
+  "sid": "s:ch1:jgnzel:1",
+  "who": "",
+  "text": "考数学的时候，我就把卷子往她那边推了推。",
+  "audio_id": "278",
+  "narr": true
+ },
+ {
+  "n": 26,
+  "pc": 30,
+  "ch": "ch1",
+  "sid": "s:ch1:w3w2ev:1",
+  "who": "曹宇航",
+  "text": "“别怕，抄我的。第一题选C。”",
+  "audio_id": "12",
+  "narr": false
+ },
+ {
+  "n": 27,
+  "pc": 31,
+  "ch": "ch1",
+  "sid": "s:ch1:2nbmtf:1",
+  "who": "范思琪",
+  "text": "我那是割阑尾去了。上回考试没参加，才坐到你们那屋去的。",
+  "audio_id": "180",
+  "narr": false
+ },
+ {
+  "n": 28,
+  "pc": 32,
+  "ch": "ch1",
+  "sid": "s:ch1:k06ool:1",
+  "who": "范思琪",
+  "text": "我平时——年级第九。我让他抄我的？",
+  "audio_id": "181",
+  "narr": false
+ },
+ {
+  "n": 29,
+  "pc": 33,
+  "ch": "ch1",
+  "sid": "s:ch1:1joxe0i:1",
+  "who": "范思琪",
+  "text": "他说“选C”的时候，那个有把握啊。那题我刚算完，选B！你倒是跟我说一声，你是蒙的啊？考试呢！",
+  "audio_id": "182",
+  "narr": false
+ },
+ {
+  "n": 30,
+  "pc": 34,
+  "ch": "ch1",
+  "sid": "s:ch1:1exdny8:1",
+  "who": "曹宇航",
+  "text": "我要是会做，还能坐第二十一考场？",
+  "audio_id": "168",
+  "narr": false
+ },
+ {
+  "n": 31,
+  "pc": 35,
+  "ch": "ch1",
+  "sid": "s:ch1:1ecplqe:1",
+  "who": "范思琪",
+  "text": "那我要是真抄了，你那不叫作弊，你那叫坑人。",
+  "audio_id": "183",
+  "narr": false
+ },
+ {
+  "n": 32,
+  "pc": 37,
+  "ch": "ch1",
+  "sid": "s:ch1:1p4yp13:1",
+  "who": "",
+  "text": "那天外头还下着大雪——",
+  "audio_id": "279",
+  "narr": true
+ },
+ {
+  "n": 33,
+  "pc": 38,
+  "ch": "ch1",
+  "sid": "s:ch1:xucb9x:1",
+  "who": "范思琪",
+  "text": "没下雪。十一月初，下什么雪。反正挺冷的。",
+  "audio_id": "184",
+  "narr": false
+ },
+ {
+  "n": 34,
+  "pc": 39,
+  "ch": "ch1",
+  "sid": "s:ch1:1j0buqg:1",
+  "who": "",
+  "text": "……反正挺冷的。",
+  "audio_id": "280",
+  "narr": true
+ },
+ {
+  "n": 35,
+  "pc": 40,
+  "ch": "ch1",
+  "sid": "s:ch1:1oacz8d:1",
+  "who": "",
+  "text": "那屋的窗户关不严，有条缝，正冲着她吹。她老缩着脖子。",
+  "audio_id": "281",
+  "narr": true
+ },
+ {
+  "n": 36,
+  "pc": 43,
+  "ch": "ch1",
+  "sid": "s:ch1:4wccxj:1",
+  "who": "范思琪",
+  "text": "这段就不用讲了吧？",
+  "audio_id": "185",
+  "narr": false
+ },
+ {
+  "n": 37,
+  "pc": 44,
+  "ch": "ch1",
+  "sid": "s:ch1:3kl137:1",
+  "who": "曹宇航",
+  "text": "为啥？",
+  "audio_id": "20",
+  "narr": false
+ },
+ {
+  "n": 38,
+  "pc": 45,
+  "ch": "ch1",
+  "sid": "s:ch1:orq833:1",
+  "who": "范思琪",
+  "text": "你能不能讲点儿我帅的？",
+  "audio_id": "186",
+  "narr": false
+ },
+ {
+  "n": 39,
+  "pc": 46,
+  "ch": "ch1",
+  "sid": "s:ch1:f3ke6v:1",
+  "who": "范思琪",
+  "text": "我就是那会儿觉得你挺帅的。",
+  "audio_id": "187",
+  "narr": false
+ },
+ {
+  "n": 40,
+  "pc": 47,
+  "ch": "ch1",
+  "sid": "s:ch1:b2k5gf:1",
+  "who": "范思琪",
+  "text": "……行。那你讲吧。你随便讲。",
+  "audio_id": "188",
+  "narr": false
+ },
+ {
+  "n": 41,
+  "pc": 49,
+  "ch": "ch1",
+  "sid": "s:ch1:1thtf02:1",
+  "who": "",
+  "text": "考完试，我还安慰她：“没考好没事儿，下个月咱俩还坐一块儿。”",
+  "audio_id": "282",
+  "narr": true
+ },
+ {
+  "n": 42,
+  "pc": 50,
+  "ch": "ch1",
+  "sid": "s:ch1:ui0k1v:1",
+  "who": "范思琪",
+  "text": "谁没考好？我那是缺考！谁要跟你坐一块儿——我下个月就回第一考场了！",
+  "audio_id": "283",
+  "narr": false
+ },
+ {
+  "n": 43,
+  "pc": 51,
+  "ch": "ch1",
+  "sid": "s:ch1:19ddbip:1",
+  "who": "",
+  "text": "反正她当时没理我。",
+  "audio_id": "284",
+  "narr": true
+ },
+ {
+  "n": 44,
+  "pc": 54,
+  "ch": "ch2",
+  "sid": "s:ch2:1tkyiqv:1",
+  "who": "",
+  "text": "到了下个月，我还真给她带了杯豆浆。",
+  "audio_id": "285",
+  "narr": true
+ },
+ {
+  "n": 45,
+  "pc": 56,
+  "ch": "ch2",
+  "sid": "s:ch2:1ka50t6:1",
+  "who": "",
+  "text": "我进第二十一考场一看——她那个座上，坐了个男的。",
+  "audio_id": "286",
+  "narr": true
+ },
+ {
+  "n": 46,
+  "pc": 57,
+  "ch": "ch2",
+  "sid": "s:ch2:nypfrb:1",
+  "who": "曹宇航",
+  "text": "上回她坐的那张桌子上，贴着名字：范思琪。我就跟同桌打听。",
+  "audio_id": "287",
+  "narr": false
+ },
+ {
+  "n": 47,
+  "pc": 58,
+  "ch": "ch2",
+  "sid": "s:ch2:ss6jmp:1",
+  "who": "同桌",
+  "text": "年级第九，你不认识啊？人家上个月就回第一考场了。",
+  "audio_id": "288",
+  "narr": false
+ },
+ {
+  "n": 48,
+  "pc": 59,
+  "ch": "ch2",
+  "sid": "s:ch2:3ng2wv:1",
+  "who": "",
+  "text": "我上哪儿认识去。学校把名次贴出来，我都是从最后头开始看，找着自己就走了。",
+  "audio_id": "289",
+  "narr": true
+ },
+ {
+  "n": 49,
+  "pc": 61,
+  "ch": "ch2",
+  "sid": "s:ch2:s1wbab:1",
+  "who": "",
+  "text": "中午，我就拎着那杯豆浆，上第一考场门口等她去了。",
+  "audio_id": "290",
+  "narr": true
+ },
+ {
+  "n": 50,
+  "pc": 63,
+  "ch": "ch2",
+  "sid": "s:ch2:1xuucqx:1",
+  "who": "范思琪",
+  "text": "我出来一看——这不是那个“选C”的吗？",
+  "audio_id": "190",
+  "narr": false
+ },
+ {
+  "n": 51,
+  "pc": 64,
+  "ch": "ch2",
+  "sid": "s:ch2:1yiv38o:1",
+  "who": "范思琪",
+  "text": "豆浆给我的啊？",
+  "audio_id": "191",
+  "narr": false
+ },
+ {
+  "n": 52,
+  "pc": 67,
+  "ch": "ch2",
+  "sid": "s:ch2:3dyn7l:1",
+  "who": "",
+  "text": "冰凉，而且没放糖。",
+  "audio_id": "291",
+  "narr": true
+ },
+ {
+  "n": 53,
+  "pc": 68,
+  "ch": "ch2",
+  "sid": "s:ch2:10k35rh:1",
+  "who": "曹宇航",
+  "text": "……挺甜的。",
+  "audio_id": "29",
+  "narr": false
+ },
+ {
+  "n": 54,
+  "pc": 70,
+  "ch": "ch2",
+  "sid": "s:ch2:5wh60c:1",
+  "who": "",
+  "text": "就这一句“挺甜的”，我乐了一下午。晚上才想起来——我压根儿就没让人家放糖。",
+  "audio_id": "292",
+  "narr": true
+ },
+ {
+  "n": 55,
+  "pc": 71,
+  "ch": "ch2",
+  "sid": "s:ch2:18r3yqq:1",
+  "who": "范思琪",
+  "text": "我走的时候跟他说：“我可不回你们那屋了。你想跟我坐一个屋，你自己考过来。”",
+  "audio_id": "192",
+  "narr": false
+ },
+ {
+  "n": 56,
+  "pc": 72,
+  "ch": "ch2",
+  "sid": "s:ch2:13kclsv:1",
+  "who": "曹宇航",
+  "text": "……行。",
+  "audio_id": "31",
+  "narr": false
+ },
+ {
+  "n": 57,
+  "pc": 75,
+  "ch": "ch3",
+  "sid": "s:ch3:1f1b6rh:1",
+  "who": "",
+  "text": "从那天起，我就开始学习了。",
+  "audio_id": "293",
+  "narr": true
+ },
+ {
+  "n": 58,
+  "pc": 76,
+  "ch": "ch3",
+  "sid": "s:ch3:rn1h2m:1",
+  "who": "",
+  "text": "头一年其实挺好追的。后头那几个考场的人都不怎么学，你学一点儿，就能往前走。",
+  "audio_id": "294",
+  "narr": true
+ },
+ {
+  "n": 59,
+  "pc": 77,
+  "ch": "ch3",
+  "sid": "s:ch3:14h9s1h:1",
+  "who": "范思琪",
+  "text": "他那可不是学了一点儿。他连初中的方程都解不利索，把初中的数学书翻出来，从头做的。",
+  "audio_id": "193",
+  "narr": false
+ },
+ {
+  "n": 60,
+  "pc": 78,
+  "ch": "ch3",
+  "sid": "s:ch3:osktsk:1",
+  "who": "",
+  "text": "可是我俩不是一个班的。一个月都说不上一句话。",
+  "audio_id": "295",
+  "narr": true
+ },
+ {
+  "n": 61,
+  "pc": 79,
+  "ch": "ch3",
+  "sid": "s:ch3:1mvamnu:1",
+  "who": "曹宇航",
+  "text": "后来我就想了个招。",
+  "audio_id": "33",
+  "narr": false
+ },
+ {
+  "n": 62,
+  "pc": 81,
+  "ch": "ch3",
+  "sid": "s:ch3:1ftx1vy:1",
+  "who": "",
+  "text": "每回考试，头天下午学校就把名单贴到每个考场门口的墙上了。谁坐哪屋、坐几号，上头都写着。",
+  "audio_id": "296",
+  "narr": true
+ },
+ {
+  "n": 63,
+  "pc": 82,
+  "ch": "ch3",
+  "sid": "s:ch3:1xwx9f5:1",
+  "who": "",
+  "text": "后来丢的，就是这个名单。",
+  "audio_id": "297",
+  "narr": true
+ },
+ {
+  "n": 64,
+  "pc": 84,
+  "ch": "ch3",
+  "sid": "s:ch3:17qs3aj:1",
+  "who": "",
+  "text": "到了晚上，各个班再去摆桌子。第一考场用的那间屋，平时就是我们班的教室。",
+  "audio_id": "298",
+  "narr": true
+ },
+ {
+  "n": 65,
+  "pc": 85,
+  "ch": "ch3",
+  "sid": "s:ch3:1275175:1",
+  "who": "曹宇航",
+  "text": "我是劳动委员，摆桌子归我管。就这么点儿权力，全使她身上了。",
+  "audio_id": "34",
+  "narr": false
+ },
+ {
+  "n": 66,
+  "pc": 86,
+  "ch": "ch3",
+  "sid": "s:ch3:jbp1bq:1",
+  "who": "",
+  "text": "我看名单上她坐几号，就把自己那张桌子搬到几号去。在桌角上，拿铅笔给她写字。",
+  "audio_id": "299",
+  "narr": true
+ },
+ {
+  "n": 67,
+  "pc": 89,
+  "ch": "ch3",
+  "sid": "s:ch3:1nvz5am:1",
+  "who": "",
+  "text": "开考前桌上不能留字，她看完就拿橡皮擦了。",
+  "audio_id": "300",
+  "narr": true
+ },
+ {
+  "n": 68,
+  "pc": 90,
+  "ch": "ch3",
+  "sid": "s:ch3:1ey8gj1:1",
+  "who": "",
+  "text": "等考完把桌子搬回去，我再在角上写一句新的——反正桌角那块木头，就归我俩用了。",
+  "audio_id": "301",
+  "narr": true
+ },
+ {
+  "n": 69,
+  "pc": 91,
+  "ch": "ch3",
+  "sid": "s:ch3:1og7ggn:1",
+  "who": "",
+  "text": "后来有一回，她问我：“你考到哪儿了？”",
+  "audio_id": "302",
+  "narr": true
+ },
+ {
+  "n": 70,
+  "pc": 92,
+  "ch": "ch3",
+  "sid": "s:ch3:iehfr4:1",
+  "who": "曹宇航",
+  "text": "下个月我就写：第十九考场。",
+  "audio_id": "35",
+  "narr": false
+ },
+ {
+  "n": 71,
+  "pc": 93,
+  "ch": "ch3",
+  "sid": "s:ch3:j7xni0:1",
+  "who": "",
+  "text": "她给我回：“才挪俩。”底下还画了个小笑脸。",
+  "audio_id": "303",
+  "narr": true
+ },
+ {
+  "n": 72,
+  "pc": 94,
+  "ch": "ch3",
+  "sid": "s:ch3:1cwwqrr:1",
+  "who": "范思琪",
+  "text": "“我那是鼓励你。”",
+  "audio_id": "194",
+  "narr": false
+ },
+ {
+  "n": 73,
+  "pc": 95,
+  "ch": "ch3",
+  "sid": "s:ch3:1inrv1t:1",
+  "who": "曹宇航",
+  "text": "那一个月，我上课光看那个笑脸了。",
+  "audio_id": "37",
+  "narr": false
+ },
+ {
+  "n": 74,
+  "pc": 97,
+  "ch": "ch3",
+  "sid": "s:ch3:bfzuy9:1",
+  "who": "",
+  "text": "桌角。铅笔字。小笑脸。",
+  "audio_id": "304",
+  "narr": true
+ },
+ {
+  "n": 75,
+  "pc": 98,
+  "ch": "ch3",
+  "sid": "s:ch3:ebvgi1:1",
+  "who": "",
+  "text": "还有那句“才挪俩”。",
+  "audio_id": "305",
+  "narr": true
+ },
+ {
+  "n": 76,
+  "pc": 102,
+  "ch": "ch4",
+  "sid": "s:ch4:1iartcc:1",
+  "who": "",
+  "text": "到了高二，我追到第十考场了。胆儿也肥了。",
+  "audio_id": "306",
+  "narr": true
+ },
+ {
+  "n": 77,
+  "pc": 103,
+  "ch": "ch4",
+  "sid": "s:ch4:1pobwvf:1",
+  "who": "",
+  "text": "有一天，我看见她扎了个辫子，挺好看的。我没好意思过去说。晚上摆桌子的时候，就在桌角上写了一句——",
+  "audio_id": "307",
+  "narr": true
+ },
+ {
+  "n": 78,
+  "pc": 104,
+  "ch": "ch4",
+  "sid": "s:ch4:4eg10w:1",
+  "who": "曹宇航",
+  "text": "“你扎辫子真好看。”",
+  "audio_id": "38",
+  "narr": false
+ },
+ {
+  "n": 79,
+  "pc": 105,
+  "ch": "ch4",
+  "sid": "s:ch4:1nv7t3d:1",
+  "who": "",
+  "text": "这句她没看着。监考老师嫌她那桌子腿晃，给换到后头去了。",
+  "audio_id": "308",
+  "narr": true
+ },
+ {
+  "n": 80,
+  "pc": 106,
+  "ch": "ch4",
+  "sid": "s:ch4:1lfgqwq:1",
+  "who": "",
+  "text": "坐在那儿的，是我们班一个戴眼镜的男生。",
+  "audio_id": "309",
+  "narr": true
+ },
+ {
+  "n": 81,
+  "pc": 107,
+  "ch": "ch4",
+  "sid": "s:ch4:17zwbj2:1",
+  "who": "",
+  "text": "第二天我美滋滋地去看。底下给我回了五个字——",
+  "audio_id": "310",
+  "narr": true
+ },
+ {
+  "n": 82,
+  "pc": 108,
+  "ch": "ch4",
+  "sid": "s:ch4:6y52h9:1",
+  "who": "戴眼镜的男生",
+  "text": "“谢谢，本人男。”",
+  "audio_id": "39",
+  "narr": false
+ },
+ {
+  "n": 83,
+  "pc": 109,
+  "ch": "ch4",
+  "sid": "s:ch4:3nlg1:1",
+  "who": "曹宇航",
+  "text": "……",
+  "audio_id": "",
+  "narr": false
+ },
+ {
+  "n": 84,
+  "pc": 110,
+  "ch": "ch4",
+  "sid": "s:ch4:1jmx3f9:1",
+  "who": "",
+  "text": "那男生回到班里还问我们：“我这头发，是不是该剪了？”",
+  "audio_id": "311",
+  "narr": true
+ },
+ {
+  "n": 85,
+  "pc": 111,
+  "ch": "ch4",
+  "sid": "s:ch4:3zukf3:1",
+  "who": "曹宇航",
+  "text": "脸都让我丢没了。",
+  "audio_id": "41",
+  "narr": false
+ },
+ {
+  "n": 86,
+  "pc": 114,
+  "ch": "ch4",
+  "sid": "s:ch4:1o02bly:1",
+  "who": "",
+  "text": "放学我就去找她了。我寻思着，得跟她解释一句——那行字，本来是写给她的。",
+  "audio_id": "312",
+  "narr": true
+ },
+ {
+  "n": 87,
+  "pc": 115,
+  "ch": "ch4",
+  "sid": "s:ch4:1yfqb7f:1",
+  "who": "范思琪",
+  "text": "曹宇航，你都看见我了，咋不过来说话？",
+  "audio_id": "195",
+  "narr": false
+ },
+ {
+  "n": 88,
+  "pc": 119,
+  "ch": "ch4",
+  "sid": "s:ch4:5nixya:1",
+  "who": "",
+  "text": "从那天开始，一到大课间，我俩就上小卖部，一人买一根烤肠。",
+  "audio_id": "313",
+  "narr": true
+ },
+ {
+  "n": 89,
+  "pc": 120,
+  "ch": "ch4",
+  "sid": "s:ch4:nrqq6a:1",
+  "who": "",
+  "text": "她边吃边翻小本子，我就在旁边替她拿着。",
+  "audio_id": "314",
+  "narr": true
+ },
+ {
+  "n": 90,
+  "pc": 121,
+  "ch": "ch4",
+  "sid": "s:ch4:1h3ldyy:1",
+  "who": "范思琪",
+  "text": "头一个礼拜，他基本就没吃着。",
+  "audio_id": "196",
+  "narr": false
+ },
+ {
+  "n": 91,
+  "pc": 122,
+  "ch": "ch4",
+  "sid": "s:ch4:10wv7nn:1",
+  "who": "曹宇航",
+  "text": "我那是……看你翻本子太辛苦。",
+  "audio_id": "315",
+  "narr": false
+ },
+ {
+  "n": 92,
+  "pc": 123,
+  "ch": "ch4",
+  "sid": "s:ch4:mpwj73:1",
+  "who": "",
+  "text": "她把那个磨毛了边的小本子合上，揣回兜里。",
+  "audio_id": "316",
+  "narr": true
+ },
+ {
+  "n": 93,
+  "pc": 124,
+  "ch": "ch4",
+  "sid": "s:ch4:usawnl:1",
+  "who": "范思琪",
+  "text": "“今天不看书。我问你三个事儿，答错一个，咬一口你的肠。”",
+  "audio_id": "317",
+  "narr": false
+ },
+ {
+  "n": 94,
+  "pc": 125,
+  "ch": "ch4",
+  "sid": "s:ch4:ddu2pu:1",
+  "who": "曹宇航",
+  "text": "“还带考的？”",
+  "audio_id": "318",
+  "narr": false
+ },
+ {
+  "n": 95,
+  "pc": 126,
+  "ch": "ch4",
+  "sid": "s:ch4:ja5yr7:1",
+  "who": "范思琪",
+  "text": "“嗯。第一个——以后大课间，你还来不来？”",
+  "audio_id": "319",
+  "narr": false
+ },
+ {
+  "n": 96,
+  "pc": 129,
+  "ch": "ch4",
+  "sid": "s:ch4:yabj04:1",
+  "who": "范思琪",
+  "text": "“第二个。以后早饭，想吃什么？”",
+  "audio_id": "320",
+  "narr": false
+ },
+ {
+  "n": 97,
+  "pc": 132,
+  "ch": "ch4",
+  "sid": "s:ch4:166pem1:1",
+  "who": "范思琪",
+  "text": "“第三个。最后一个。”",
+  "audio_id": "321",
+  "narr": false
+ },
+ {
+  "n": 98,
+  "pc": 135,
+  "ch": "ch4",
+  "sid": "s:ch4:tnl2gz:1",
+  "who": "",
+  "text": "三个问题问完，她把小本子揣回了兜里。",
+  "audio_id": "322",
+  "narr": true
+ },
+ {
+  "n": 99,
+  "pc": 136,
+  "ch": "ch4",
+  "sid": "s:ch4:sbl9f2:1",
+  "who": "",
+  "text": "那天回去的路上，我嘴里全是烤肠味儿，脑子里却全是那句“你去哪儿，我就去哪儿”。",
+  "audio_id": "323",
+  "narr": true
+ },
+ {
+  "n": 100,
+  "pc": 138,
+  "ch": "ch5",
+  "sid": "s:ch5:1htoamq:1",
+  "who": "",
+  "text": "也就是那会儿，考场门口贴的名单，开始出事了。",
+  "audio_id": "324",
+  "narr": true
+ },
+ {
+  "n": 101,
+  "pc": 139,
+  "ch": "ch5",
+  "sid": "s:ch5:gx9rna:1",
+  "who": "",
+  "text": "本来考完试，名单就没用了，没人管。结果有一回，主任要拿名单对成绩——就缺我那屋的。",
+  "audio_id": "325",
+  "narr": true
+ },
+ {
+  "n": 102,
+  "pc": 140,
+  "ch": "ch5",
+  "sid": "s:ch5:id20ba:1",
+  "who": "",
+  "text": "再往前一查：回回都缺我那屋的。",
+  "audio_id": "326",
+  "narr": true
+ },
+ {
+  "n": 103,
+  "pc": 141,
+  "ch": "ch5",
+  "sid": "s:ch5:1y93umb:1",
+  "who": "曹宇航",
+  "text": "这段要不别讲了？",
+  "audio_id": "48",
+  "narr": false
+ },
+ {
+  "n": 104,
+  "pc": 142,
+  "ch": "ch5",
+  "sid": "s:ch5:1h7fm6a:1",
+  "who": "范思琪",
+  "text": "为啥不讲？",
+  "audio_id": "200",
+  "narr": false
+ },
+ {
+  "n": 105,
+  "pc": 143,
+  "ch": "ch5",
+  "sid": "s:ch5:c1f4hf:1",
+  "who": "",
+  "text": "二十来个考场，就丢我那一张。",
+  "audio_id": "327",
+  "narr": true
+ },
+ {
+  "n": 106,
+  "pc": 144,
+  "ch": "ch5",
+  "sid": "s:ch5:hhwzch:1",
+  "who": "同桌",
+  "text": "曹宇航，你是不是得罪谁了？有人盯上你了。",
+  "audio_id": "50",
+  "narr": false
+ },
+ {
+  "n": 107,
+  "pc": 145,
+  "ch": "ch5",
+  "sid": "s:ch5:1flep9i:1",
+  "who": "曹宇航",
+  "text": "我同桌想得还挺多。",
+  "audio_id": "51",
+  "narr": false
+ },
+ {
+  "n": 108,
+  "pc": 146,
+  "ch": "ch5",
+  "sid": "s:ch5:lyzfi0:1",
+  "who": "",
+  "text": "主任查不出来是谁。可我是劳动委员，摆考场、收考场都有我。东西丢了，那就得算我的。",
+  "audio_id": "328",
+  "narr": true
+ },
+ {
+  "n": 109,
+  "pc": 148,
+  "ch": "ch5",
+  "sid": "s:ch5:cnf0zc:1",
+  "who": "",
+  "text": "罚我扫了一个礼拜的楼道。四层楼。四层楼是有点儿多。",
+  "audio_id": "329",
+  "narr": true
+ },
+ {
+  "n": 110,
+  "pc": 149,
+  "ch": "ch5",
+  "sid": "s:ch5:1e3s771:1",
+  "who": "",
+  "text": "扫到第三天，她来了。买了两根烤肠，全给我了。",
+  "audio_id": "330",
+  "narr": true
+ },
+ {
+  "n": 111,
+  "pc": 150,
+  "ch": "ch5",
+  "sid": "s:ch5:jqo80y:1",
+  "who": "",
+  "text": "她平时都是咬我的。那天，她自己一口都没吃，还帮我扫了两层。",
+  "audio_id": "331",
+  "narr": true
+ },
+ {
+  "n": 112,
+  "pc": 152,
+  "ch": "ch5",
+  "sid": "s:ch5:1lddjmg:1",
+  "who": "范思琪",
+  "text": "“你就吃你的。”",
+  "audio_id": "201",
+  "narr": false
+ },
+ {
+  "n": 113,
+  "pc": 153,
+  "ch": "ch5",
+  "sid": "s:ch5:95pjp7:1",
+  "who": "曹宇航",
+  "text": "我当时特别感动。我说：“你对我可真好。”",
+  "audio_id": "53",
+  "narr": false
+ },
+ {
+  "n": 114,
+  "pc": 154,
+  "ch": "ch5",
+  "sid": "s:ch5:wjdh6m:1",
+  "who": "",
+  "text": "她一边扫地，一边问我——",
+  "audio_id": "332",
+  "narr": true
+ },
+ {
+  "n": 115,
+  "pc": 155,
+  "ch": "ch5",
+  "sid": "s:ch5:1qwkmr2:1",
+  "who": "范思琪",
+  "text": "“你说，揭名单这个人，他是不是有病啊？”",
+  "audio_id": "202",
+  "narr": false
+ },
+ {
+  "n": 116,
+  "pc": 159,
+  "ch": "ch5",
+  "sid": "s:ch5:9hunm4:1",
+  "who": "",
+  "text": "我当时还不知道——这人就站在我旁边，还帮我扫了两层楼。",
+  "audio_id": "333",
+  "narr": true
+ },
+ {
+  "n": 117,
+  "pc": 162,
+  "ch": "ch6",
+  "sid": "s:ch6:1gjw134:1",
+  "who": "",
+  "text": "到了高三，就难追了。前头那些人，个个都玩命学。",
+  "audio_id": "334",
+  "narr": true
+ },
+ {
+  "n": 118,
+  "pc": 163,
+  "ch": "ch6",
+  "sid": "s:ch6:1jvsqtz:1",
+  "who": "",
+  "text": "到十月份，我好不容易进了第二考场。跟她那屋，就差最后一个了。",
+  "audio_id": "335",
+  "narr": true
+ },
+ {
+  "n": 119,
+  "pc": 164,
+  "ch": "ch6",
+  "sid": "s:ch6:gxlp86:1",
+  "who": "曹宇航",
+  "text": "我当时想：再有一个月。",
+  "audio_id": "55",
+  "narr": false
+ },
+ {
+  "n": 120,
+  "pc": 166,
+  "ch": "ch6",
+  "sid": "s:ch6:1cf8v0b:1",
+  "who": "",
+  "text": "结果十一月考试那天早上，我肚子疼。疼得直不起腰来。",
+  "audio_id": "336",
+  "narr": true
+ },
+ {
+  "n": 121,
+  "pc": 169,
+  "ch": "ch6",
+  "sid": "s:ch6:1ftzce2:1",
+  "who": "",
+  "text": "我就这么在楼道里碰见了她。她看了我一眼，脸都白了。",
+  "audio_id": "337",
+  "narr": true
+ },
+ {
+  "n": 122,
+  "pc": 170,
+  "ch": "ch6",
+  "sid": "s:ch6:npfjf2:1",
+  "who": "范思琪",
+  "text": "“曹宇航，你都疼成这样了还往考场走？你有病吧。”",
+  "audio_id": "203",
+  "narr": false
+ },
+ {
+  "n": 123,
+  "pc": 171,
+  "ch": "ch6",
+  "sid": "s:ch6:18x9llm:1",
+  "who": "范思琪",
+  "text": "“站好。哪儿疼？”",
+  "audio_id": "204",
+  "narr": false
+ },
+ {
+  "n": 124,
+  "pc": 172,
+  "ch": "ch6",
+  "sid": "s:ch6:gtpacu:1",
+  "who": "",
+  "text": "她伸手在我肚子右下边按了一下，一松手——我差点蹦起来。",
+  "audio_id": "338",
+  "narr": true
+ },
+ {
+  "n": 125,
+  "pc": 173,
+  "ch": "ch6",
+  "sid": "s:ch6:cwath0:1",
+  "who": "范思琪",
+  "text": "“右下腹那儿？别乱按了。走，跟我去校医室，然后去医院。”",
+  "audio_id": "205",
+  "narr": false
+ },
+ {
+  "n": 126,
+  "pc": 174,
+  "ch": "ch6",
+  "sid": "s:ch6:1x4u1qu:1",
+  "who": "",
+  "text": "她把我的笔袋往书包里一塞，拽着我就往楼下跑。",
+  "audio_id": "339",
+  "narr": true
+ },
+ {
+  "n": 127,
+  "pc": 176,
+  "ch": "ch6",
+  "sid": "s:ch6:1mwm35:1",
+  "who": "",
+  "text": "到了医院一查：急性阑尾炎。当天就住下了。",
+  "audio_id": "340",
+  "narr": true
+ },
+ {
+  "n": 128,
+  "pc": 177,
+  "ch": "ch6",
+  "sid": "s:ch6:4su77k:1",
+  "who": "",
+  "text": "没参加考试的，按零分算。下一回，坐第二十一考场。以前考第几，都没用。",
+  "audio_id": "341",
+  "narr": true
+ },
+ {
+  "n": 129,
+  "pc": 178,
+  "ch": "ch6",
+  "sid": "s:ch6:1gpm2n1:1",
+  "who": "",
+  "text": "等我再从医院出来，十一月那场考试，早就考完了。",
+  "audio_id": "342",
+  "narr": true
+ },
+ {
+  "n": 130,
+  "pc": 179,
+  "ch": "ch6",
+  "sid": "s:ch6:1oc99cs:1",
+  "who": "曹宇航",
+  "text": "我追了整整两年，眼看就剩一个屋了。这一下，全回去了。",
+  "audio_id": "59",
+  "narr": false
+ },
+ {
+  "n": 131,
+  "pc": 180,
+  "ch": "ch6",
+  "sid": "s:ch6:1q6g1nn:1",
+  "who": "曹宇航",
+  "text": "我回去就回去吧。我把年级第九，也给拽回去了。",
+  "audio_id": "60",
+  "narr": false
+ },
+ {
+  "n": 132,
+  "pc": 181,
+  "ch": "ch6",
+  "sid": "s:ch6:q0s8ud:1",
+  "who": "",
+  "text": "有个事儿，我一直没告诉她——疼得蹲在楼道里那会儿，我脑子里第一个蹦出来的人，是她。",
+  "audio_id": "343",
+  "narr": true
+ },
+ {
+  "n": 133,
+  "pc": 183,
+  "ch": "ch7",
+  "sid": "s:ch7:1xn5dds:1",
+  "who": "",
+  "text": "那年冬天，她最想考的那所大学，给高三学生办冬令营。",
+  "audio_id": "344",
+  "narr": true
+ },
+ {
+  "n": 134,
+  "pc": 184,
+  "ch": "ch7",
+  "sid": "s:ch7:15yeir:1",
+  "who": "",
+  "text": "报名表得学校盖章。想去的人太多，学校就定了：只给十个人盖。",
+  "audio_id": "345",
+  "narr": true
+ },
+ {
+  "n": 135,
+  "pc": 185,
+  "ch": "ch7",
+  "sid": "s:ch7:wl0x52:1",
+  "who": "",
+  "text": "按最近这一回考试的名次来。最近这一回，就是十一月。",
+  "audio_id": "346",
+  "narr": true
+ },
+ {
+  "n": 136,
+  "pc": 186,
+  "ch": "ch7",
+  "sid": "s:ch7:d70n0a:1",
+  "who": "范思琪",
+  "text": "这一回，我是零分。就没有我了。",
+  "audio_id": "206",
+  "narr": false
+ },
+ {
+  "n": 137,
+  "pc": 187,
+  "ch": "ch7",
+  "sid": "s:ch7:uuqyoy:1",
+  "who": "",
+  "text": "她没告诉我。是我同桌说漏了嘴，我才知道的。",
+  "audio_id": "347",
+  "narr": true
+ },
+ {
+  "n": 138,
+  "pc": 188,
+  "ch": "ch7",
+  "sid": "s:ch7:dz9ix:1",
+  "who": "曹宇航",
+  "text": "我也难受。我在被窝里哭了一鼻子。",
+  "audio_id": "62",
+  "narr": false
+ },
+ {
+  "n": 139,
+  "pc": 189,
+  "ch": "ch7",
+  "sid": "s:ch7:y6lwbu:1",
+  "who": "曹宇航",
+  "text": "可是你要问我后不后悔——我不后悔。",
+  "audio_id": "63",
+  "narr": false
+ },
+ {
+  "n": 140,
+  "pc": 190,
+  "ch": "ch7",
+  "sid": "s:ch7:mgfxae:1",
+  "who": "范思琪",
+  "text": "我妈都上学校来了。我妈问我：“你图啥呀？”",
+  "audio_id": "207",
+  "narr": false
+ },
+ {
+  "n": 141,
+  "pc": 191,
+  "ch": "ch7",
+  "sid": "s:ch7:1qbyja6:1",
+  "who": "范思琪",
+  "text": "我说：“妈，我割阑尾那回，有你陪着我。他那天早上，旁边就他一个人。”",
+  "audio_id": "208",
+  "narr": false
+ },
+ {
+  "n": 142,
+  "pc": 192,
+  "ch": "ch7",
+  "sid": "s:ch7:1hhm22s:1",
+  "who": "",
+  "text": "她妈没再说啥。第二天熬了一锅小米粥，让她给我送去。",
+  "audio_id": "348",
+  "narr": true
+ },
+ {
+  "n": 143,
+  "pc": 194,
+  "ch": "ch7",
+  "sid": "s:ch7:gts662:1",
+  "who": "曹宇航",
+  "text": "可我知道了这个事，我就没脸见她了。",
+  "audio_id": "66",
+  "narr": false
+ },
+ {
+  "n": 144,
+  "pc": 195,
+  "ch": "ch7",
+  "sid": "s:ch7:hyfmsj:1",
+  "who": "曹宇航",
+  "text": "她那个第九，是她一天一天学出来的。我一个肚子疼，就给人弄没了。",
+  "audio_id": "67",
+  "narr": false
+ },
+ {
+  "n": 145,
+  "pc": 196,
+  "ch": "ch7",
+  "sid": "s:ch7:1l4peky:1",
+  "who": "",
+  "text": "所以我出了院，就开始躲着她。",
+  "audio_id": "349",
+  "narr": true
+ },
+ {
+  "n": 146,
+  "pc": 197,
+  "ch": "ch7",
+  "sid": "s:ch7:1hr4tvg:1",
+  "who": "范思琪",
+  "text": "他连躲都不会躲。他个儿那么高，蹲在花坛后头，我看得清清楚楚的。",
+  "audio_id": "209",
+  "narr": false
+ },
+ {
+  "n": 147,
+  "pc": 199,
+  "ch": "ch7",
+  "sid": "s:ch7:1xuaxhm:1",
+  "who": "范思琪",
+  "text": "大课间我也不去小卖部了。我就站在二楼窗户那儿，往下看。",
+  "audio_id": "210",
+  "narr": false
+ },
+ {
+  "n": 148,
+  "pc": 200,
+  "ch": "ch7",
+  "sid": "s:ch7:xlhx43:1",
+  "who": "范思琪",
+  "text": "他还跟以前一样，买两根烤肠，站在那儿等我。",
+  "audio_id": "211",
+  "narr": false
+ },
+ {
+  "n": 149,
+  "pc": 201,
+  "ch": "ch7",
+  "sid": "s:ch7:1to6209:1",
+  "who": "范思琪",
+  "text": "等到打铃了，他把自己那根吃了，把我那根拿回去了。",
+  "audio_id": "212",
+  "narr": false
+ },
+ {
+  "n": 150,
+  "pc": 204,
+  "ch": "ch7",
+  "sid": "s:ch7:y15gqv:1",
+  "who": "范思琪",
+  "text": "我等了他十一天。",
+  "audio_id": "213",
+  "narr": false
+ },
+ {
+  "n": 151,
+  "pc": 205,
+  "ch": "ch7",
+  "sid": "s:ch7:151ud0u:1",
+  "who": "曹宇航",
+  "text": "你还数着呢？",
+  "audio_id": "73",
+  "narr": false
+ },
+ {
+  "n": 152,
+  "pc": 206,
+  "ch": "ch7",
+  "sid": "s:ch7:7s88mz:1",
+  "who": "范思琪",
+  "text": "嗯。我数着呢。",
+  "audio_id": "214",
+  "narr": false
+ },
+ {
+  "n": 153,
+  "pc": 207,
+  "ch": "ch7",
+  "sid": "s:ch7:ryhb4c:1",
+  "who": "曹宇航",
+  "text": "有好几回，我都走到楼梯口了，又回去了。",
+  "audio_id": "75",
+  "narr": false
+ },
+ {
+  "n": 154,
+  "pc": 208,
+  "ch": "ch7",
+  "sid": "s:ch7:tjp2zw:1",
+  "who": "曹宇航",
+  "text": "我想着，等她考上大学，我再去跟她道歉。",
+  "audio_id": "76",
+  "narr": false
+ },
+ {
+  "n": 155,
+  "pc": 209,
+  "ch": "ch7",
+  "sid": "s:ch7:ke2twd:1",
+  "who": "范思琪",
+  "text": "那十一天，我也生他的气。",
+  "audio_id": "215",
+  "narr": false
+ },
+ {
+  "n": 156,
+  "pc": 210,
+  "ch": "ch7",
+  "sid": "s:ch7:1rp07j9:1",
+  "who": "范思琪",
+  "text": "我不是气他耽误我考试。我是气他问都不问我一声，就替我后悔上了。",
+  "audio_id": "216",
+  "narr": false
+ },
+ {
+  "n": 157,
+  "pc": 211,
+  "ch": "ch7",
+  "sid": "s:ch7:1tvvcx5:1",
+  "who": "曹宇航",
+  "text": "“……对不起。”",
+  "audio_id": "350",
+  "narr": false
+ },
+ {
+  "n": 158,
+  "pc": 212,
+  "ch": "ch7",
+  "sid": "s:ch7:17ok4mn:1",
+  "who": "范思琪",
+  "text": "“我不缺你一句对不起。先把欠我的十一天还上。”",
+  "audio_id": "351",
+  "narr": false
+ },
+ {
+  "n": 159,
+  "pc": 213,
+  "ch": "ch7",
+  "sid": "s:ch7:1rsa84r:1",
+  "who": "曹宇航",
+  "text": "“怎么还？”",
+  "audio_id": "352",
+  "narr": false
+ },
+ {
+  "n": 160,
+  "pc": 214,
+  "ch": "ch7",
+  "sid": "s:ch7:ekvszw:1",
+  "who": "范思琪",
+  "text": "“以后大课间，该来还得来。别让我再数到第十二天。”",
+  "audio_id": "353",
+  "narr": false
+ },
+ {
+  "n": 161,
+  "pc": 216,
+  "ch": "ch8",
+  "sid": "s:ch8:q3mnwk:1",
+  "who": "",
+  "text": "到了十二月，又考试了。",
+  "audio_id": "354",
+  "narr": true
+ },
+ {
+  "n": 162,
+  "pc": 217,
+  "ch": "ch8",
+  "sid": "s:ch8:fp5z19:1",
+  "who": "",
+  "text": "我上四楼，进了第二十一考场。刚坐下，她也进来了。",
+  "audio_id": "355",
+  "narr": true
+ },
+ {
+  "n": 163,
+  "pc": 218,
+  "ch": "ch8",
+  "sid": "s:ch8:13kz98x:1",
+  "who": "曹宇航",
+  "text": "……？！",
+  "audio_id": "",
+  "narr": false
+ },
+ {
+  "n": 164,
+  "pc": 219,
+  "ch": "ch8",
+  "sid": "s:ch8:pqf9sb:1",
+  "who": "",
+  "text": "上一回全年级就我俩缺考。俩零分，排在名单最后头。",
+  "audio_id": "356",
+  "narr": true
+ },
+ {
+  "n": 165,
+  "pc": 220,
+  "ch": "ch8",
+  "sid": "s:ch8:1f6ghcp:1",
+  "who": "",
+  "text": "倒数第一是我。倒数第二是她。",
+  "audio_id": "357",
+  "narr": true
+ },
+ {
+  "n": 166,
+  "pc": 221,
+  "ch": "ch8",
+  "sid": "s:ch8:jrl5pm:1",
+  "who": "",
+  "text": "座位就挨着——还是头一回见面时的那两个座。",
+  "audio_id": "358",
+  "narr": true
+ },
+ {
+  "n": 167,
+  "pc": 223,
+  "ch": "ch8",
+  "sid": "s:ch8:19mh67o:1",
+  "who": "范思琪",
+  "text": "那个窗户两年了都没人修。那条缝，正冲着我吹。",
+  "audio_id": "217",
+  "narr": false
+ },
+ {
+  "n": 168,
+  "pc": 224,
+  "ch": "ch8",
+  "sid": "s:ch8:134vx9v:1",
+  "who": "范思琪",
+  "text": "我就缩着脖子，也不敢看他。",
+  "audio_id": "218",
+  "narr": false
+ },
+ {
+  "n": 169,
+  "pc": 225,
+  "ch": "ch8",
+  "sid": "s:ch8:1u6qad2:1",
+  "who": "范思琪",
+  "text": "我以为他得骂我一顿。",
+  "audio_id": "219",
+  "narr": false
+ },
+ {
+  "n": 170,
+  "pc": 226,
+  "ch": "ch8",
+  "sid": "s:ch8:mdrom1:1",
+  "who": "范思琪",
+  "text": "然后他站起来，把校服脱了，叠了叠，塞到那条缝里头，给我堵上了。",
+  "audio_id": "220",
+  "narr": false
+ },
+ {
+  "n": 171,
+  "pc": 228,
+  "ch": "ch8",
+  "sid": "s:ch8:y0r1uu:1",
+  "who": "曹宇航",
+  "text": "“没考好没事儿。咱俩还坐一块儿。”",
+  "audio_id": "84",
+  "narr": false
+ },
+ {
+  "n": 172,
+  "pc": 229,
+  "ch": "ch8",
+  "sid": "s:ch8:1p14t8a:1",
+  "who": "范思琪",
+  "text": "这话是他头一回见我的时候说的。我自己都忘了。",
+  "audio_id": "221",
+  "narr": false
+ },
+ {
+  "n": 173,
+  "pc": 230,
+  "ch": "ch8",
+  "sid": "s:ch8:1dxwbld:1",
+  "who": "曹宇航",
+  "text": "我没忘。",
+  "audio_id": "86",
+  "narr": false
+ },
+ {
+  "n": 174,
+  "pc": 231,
+  "ch": "ch8",
+  "sid": "s:ch8:1sonhuy:1",
+  "who": "",
+  "text": "她低着头。卷子发下来，上头的字她都看不清了。",
+  "audio_id": "359",
+  "narr": true
+ },
+ {
+  "n": 175,
+  "pc": 232,
+  "ch": "ch8",
+  "sid": "s:ch8:eqx95o:1",
+  "who": "范思琪",
+  "text": "“曹宇航，你好好考。考完了，我先回第一考场。我在那儿等你。”",
+  "audio_id": "222",
+  "narr": false
+ },
+ {
+  "n": 176,
+  "pc": 235,
+  "ch": "ch8",
+  "sid": "s:ch8:1rd99gv:1",
+  "who": "",
+  "text": "那天考完，她拉着我就上了小卖部。",
+  "audio_id": "360",
+  "narr": true
+ },
+ {
+  "n": 177,
+  "pc": 236,
+  "ch": "ch8",
+  "sid": "s:ch8:1t8qrfd:1",
+  "who": "范思琪",
+  "text": "“我欠你十一天的。我给你买十一根烤肠。”",
+  "audio_id": "223",
+  "narr": false
+ },
+ {
+  "n": 178,
+  "pc": 237,
+  "ch": "ch8",
+  "sid": "s:ch8:1o4driz:1",
+  "who": "",
+  "text": "她吃了三根，剩下的八根全塞给了我。一边吃，她一边念以后想去的大学。我说：那我也去。",
+  "audio_id": "361",
+  "narr": true
+ },
+ {
+  "n": 179,
+  "pc": 238,
+  "ch": "ch8",
+  "sid": "s:ch8:19lxxv8:1",
+  "who": "",
+  "text": "那回，她回了第一考场。我也回了第二考场。还是差那一个屋。",
+  "audio_id": "362",
+  "narr": true
+ },
+ {
+  "n": 180,
+  "pc": 240,
+  "ch": "ch9",
+  "sid": "s:ch9:uh6a7u:1",
+  "who": "",
+  "text": "往后那半年，我一天都没敢松。",
+  "audio_id": "363",
+  "narr": true
+ },
+ {
+  "n": 181,
+  "pc": 241,
+  "ch": "ch9",
+  "sid": "s:ch9:1x4ezza:1",
+  "who": "",
+  "text": "她把她的错题本给了我。跟我说：“最后那道大题你先别管。先把不该丢的分，捡回来。”",
+  "audio_id": "364",
+  "narr": true
+ },
+ {
+  "n": 182,
+  "pc": 243,
+  "ch": "ch9",
+  "sid": "s:ch9:1xskajm:1",
+  "who": "",
+  "text": "到了五月，高考前最后一回模拟考，也是最后一回按名次分考场了。",
+  "audio_id": "365",
+  "narr": true
+ },
+ {
+  "n": 183,
+  "pc": 244,
+  "ch": "ch9",
+  "sid": "s:ch9:1ptq1ju:1",
+  "who": "",
+  "text": "名单贴出来，我没敢去看。是我同桌跑回来跟我说——",
+  "audio_id": "366",
+  "narr": true
+ },
+ {
+  "n": 184,
+  "pc": 245,
+  "ch": "ch9",
+  "sid": "s:ch9:15202k1:1",
+  "who": "同桌",
+  "text": "“你进第一考场了！二十七号！”",
+  "audio_id": "89",
+  "narr": false
+ },
+ {
+  "n": 185,
+  "pc": 246,
+  "ch": "ch9",
+  "sid": "s:ch9:1svmj67:1",
+  "who": "曹宇航",
+  "text": "第一考场！",
+  "audio_id": "90",
+  "narr": false
+ },
+ {
+  "n": 186,
+  "pc": 247,
+  "ch": "ch9",
+  "sid": "s:ch9:1fqbuxt:1",
+  "who": "",
+  "text": "那天晚上，我连桌子都没敢去摆。是我同桌帮着摆的。",
+  "audio_id": "367",
+  "narr": true
+ },
+ {
+  "n": 187,
+  "pc": 248,
+  "ch": "ch9",
+  "sid": "s:ch9:13tbl9l:1",
+  "who": "",
+  "text": "第二天早上，我进去一看——二十七号摆的，就是我自己那张桌子。",
+  "audio_id": "368",
+  "narr": true
+ },
+ {
+  "n": 188,
+  "pc": 249,
+  "ch": "ch9",
+  "sid": "s:ch9:1vxngf9:1",
+  "who": "",
+  "text": "桌角上有一行铅笔字，是她写的。",
+  "audio_id": "369",
+  "narr": true
+ },
+ {
+  "n": 189,
+  "pc": 251,
+  "ch": "ch9",
+  "sid": "s:ch9:w8m72g:1",
+  "who": "范思琪",
+  "text": "“你怎么才来。”",
+  "audio_id": "224",
+  "narr": false
+ },
+ {
+  "n": 190,
+  "pc": 252,
+  "ch": "ch9",
+  "sid": "s:ch9:1xo135i:1",
+  "who": "",
+  "text": "我趴在桌子上，半天没抬起头来。",
+  "audio_id": "370",
+  "narr": true
+ },
+ {
+  "n": 191,
+  "pc": 253,
+  "ch": "ch9",
+  "sid": "s:ch9:2csioq:1",
+  "who": "",
+  "text": "她就坐在我前头。我知道她哭了。我没敢回头。",
+  "audio_id": "371",
+  "narr": true
+ },
+ {
+  "n": 192,
+  "pc": 254,
+  "ch": "ch9",
+  "sid": "s:ch9:pt2swg:1",
+  "who": "",
+  "text": "我怕我一回头，我也得哭。",
+  "audio_id": "372",
+  "narr": true
+ },
+ {
+  "n": 193,
+  "pc": 257,
+  "ch": "ch9",
+  "sid": "s:ch9:bahes3:1",
+  "who": "",
+  "text": "高考，我俩分在同一个考点，隔着两栋楼。",
+  "audio_id": "373",
+  "narr": true
+ },
+ {
+  "n": 194,
+  "pc": 258,
+  "ch": "ch9",
+  "sid": "s:ch9:4nxbm7:1",
+  "who": "",
+  "text": "我跟自己说：考完了，就跟她表白。",
+  "audio_id": "374",
+  "narr": true
+ },
+ {
+  "n": 195,
+  "pc": 259,
+  "ch": "ch9",
+  "sid": "s:ch9:14shwxu:1",
+  "who": "",
+  "text": "我俩约好了：最后一科考完，在考点南门见。",
+  "audio_id": "375",
+  "narr": true
+ },
+ {
+  "n": 196,
+  "pc": 260,
+  "ch": "ch9",
+  "sid": "s:ch9:3lomue:1",
+  "who": "曹宇航",
+  "text": "北门。",
+  "audio_id": "92",
+  "narr": false
+ },
+ {
+  "n": 197,
+  "pc": 261,
+  "ch": "ch9",
+  "sid": "s:ch9:3lq4me:1",
+  "who": "范思琪",
+  "text": "南门。",
+  "audio_id": "225",
+  "narr": false
+ },
+ {
+  "n": 198,
+  "pc": 262,
+  "ch": "ch9",
+  "sid": "s:ch9:1rwzrvn:1",
+  "who": "阿姨",
+  "text": "你们看见没有？快八年了，他还不认。",
+  "audio_id": "172",
+  "narr": false
+ },
+ {
+  "n": 199,
+  "pc": 263,
+  "ch": "ch9",
+  "sid": "s:ch9:1rip5tz:1",
+  "who": "阿姨",
+  "text": "小曹，当着阿姨的面说实话——你当时到底认准的哪个门？",
+  "audio_id": "173",
+  "narr": false
+ },
+ {
+  "n": 200,
+  "pc": 266,
+  "ch": "ch9",
+  "sid": "s:ch9:11ab0at:1",
+  "who": "",
+  "text": "反正我先在北门站了半个钟头，人都走光了，也没见着她。",
+  "audio_id": "376",
+  "narr": true
+ },
+ {
+  "n": 201,
+  "pc": 267,
+  "ch": "ch9",
+  "sid": "s:ch9:aaqxh0:1",
+  "who": "",
+  "text": "我又沿着围墙绕到南门，也站了半个钟头。考试不让带手机，也没法给她打电话。",
+  "audio_id": "377",
+  "narr": true
+ },
+ {
+  "n": 202,
+  "pc": 268,
+  "ch": "ch9",
+  "sid": "s:ch9:1lnweqv:1",
+  "who": "",
+  "text": "我就想：她是不是等得不耐烦，先走了。",
+  "audio_id": "378",
+  "narr": true
+ },
+ {
+  "n": 203,
+  "pc": 269,
+  "ch": "ch9",
+  "sid": "s:ch9:1etu792:1",
+  "who": "",
+  "text": "我就绕着围墙去找她。走到拐角那儿，有个煎饼摊。",
+  "audio_id": "379",
+  "narr": true
+ },
+ {
+  "n": 204,
+  "pc": 271,
+  "ch": "ch9",
+  "sid": "s:ch9:tej36m:1",
+  "who": "",
+  "text": "我一抬头——她也正绕着围墙，往我这边走呢。",
+  "audio_id": "380",
+  "narr": true
+ },
+ {
+  "n": 205,
+  "pc": 272,
+  "ch": "ch9",
+  "sid": "s:ch9:1y9jz1j:1",
+  "who": "",
+  "text": "后来她告诉我，她在南门等不着我，也绕着围墙找了两圈。",
+  "audio_id": "381",
+  "narr": true
+ },
+ {
+  "n": 206,
+  "pc": 273,
+  "ch": "ch9",
+  "sid": "s:ch9:zcgh3w:1",
+  "who": "",
+  "text": "那会儿，我想了两年半的词，一句都想不起来了。",
+  "audio_id": "382",
+  "narr": true
+ },
+ {
+  "n": 207,
+  "pc": 276,
+  "ch": "ch9",
+  "sid": "s:ch9:3pnnyi:1",
+  "who": "摊煎饼的大姐",
+  "text": "“加肠不？”",
+  "audio_id": "96",
+  "narr": false
+ },
+ {
+  "n": 208,
+  "pc": 277,
+  "ch": "ch9",
+  "sid": "s:ch9:13k2vxv:1",
+  "who": "曹宇航",
+  "text": "……加。",
+  "audio_id": "97",
+  "narr": false
+ },
+ {
+  "n": 209,
+  "pc": 278,
+  "ch": "ch9",
+  "sid": "s:ch9:q3b1cm:1",
+  "who": "曹宇航",
+  "text": "“那你这是答应了？”",
+  "audio_id": "383",
+  "narr": false
+ },
+ {
+  "n": 210,
+  "pc": 279,
+  "ch": "ch9",
+  "sid": "s:ch9:1jr0kf6:1",
+  "who": "范思琪",
+  "text": "“我说的是加肠……”",
+  "audio_id": "384",
+  "narr": false
+ },
+ {
+  "n": 211,
+  "pc": 280,
+  "ch": "ch9",
+  "sid": "s:ch9:1uj90vq:1",
+  "who": "",
+  "text": "她瞪了我一眼，没绷住，自己先笑了。",
+  "audio_id": "385",
+  "narr": true
+ },
+ {
+  "n": 212,
+  "pc": 281,
+  "ch": "ch9",
+  "sid": "s:ch9:14em1uc:1",
+  "who": "范思琪",
+  "text": "“行。那个，也答应了。”",
+  "audio_id": "386",
+  "narr": false
+ },
+ {
+  "n": 213,
+  "pc": 282,
+  "ch": "ch9",
+  "sid": "s:ch9:h7bmh9:1",
+  "who": "",
+  "text": "那个煎饼我到现在都记得：六块五。",
+  "audio_id": "387",
+  "narr": true
+ },
+ {
+  "n": 214,
+  "pc": 283,
+  "ch": "ch9",
+  "sid": "s:ch9:6ja87a:1",
+  "who": "范思琪",
+  "text": "七块。你加了两根肠。",
+  "audio_id": "227",
+  "narr": false
+ },
+ {
+  "n": 215,
+  "pc": 284,
+  "ch": "ch9",
+  "sid": "s:ch9:bcnfxn:1",
+  "who": "",
+  "text": "那个冬令营她没去成。可她最想考的那个大学，她自己考进去了。",
+  "audio_id": "388",
+  "narr": true
+ },
+ {
+  "n": 216,
+  "pc": 285,
+  "ch": "ch9",
+  "sid": "s:ch9:zq80i5:1",
+  "who": "",
+  "text": "我也考到了那个城市。",
+  "audio_id": "389",
+  "narr": true
+ },
+ {
+  "n": 217,
+  "pc": 287,
+  "ch": "ch10",
+  "sid": "s:ch10:1y7riqd:1",
+  "who": "",
+  "text": "二零二三年过年，我头一回上她家。",
+  "audio_id": "390",
+  "narr": true
+ },
+ {
+  "n": 218,
+  "pc": 288,
+  "ch": "ch10",
+  "sid": "s:ch10:hh7a0i:1",
+  "who": "",
+  "text": "就是一开头讲的那一回。",
+  "audio_id": "391",
+  "narr": true
+ },
+ {
+  "n": 219,
+  "pc": 289,
+  "ch": "ch10",
+  "sid": "s:ch10:1k8fox6:1",
+  "who": "阿姨",
+  "text": "说完了？",
+  "audio_id": "174",
+  "narr": false
+ },
+ {
+  "n": 220,
+  "pc": 290,
+  "ch": "ch10",
+  "sid": "s:ch10:zeztzy:1",
+  "who": "曹宇航",
+  "text": "说完了。阿姨，现在您能说了吧——当年那些名单，到底是谁揭的？",
+  "audio_id": "102",
+  "narr": false
+ },
+ {
+  "n": 221,
+  "pc": 292,
+  "ch": "ch10",
+  "sid": "s:ch10:jngq3g:1",
+  "who": "",
+  "text": "阿姨把那个塑料袋，往我面前推了推。",
+  "audio_id": "392",
+  "narr": true
+ },
+ {
+  "n": 222,
+  "pc": 293,
+  "ch": "ch10",
+  "sid": "s:ch10:iga9di:1",
+  "who": "阿姨",
+  "text": "“搬了两回家，她都不让扔。”",
+  "audio_id": "175",
+  "narr": false
+ },
+ {
+  "n": 223,
+  "pc": 294,
+  "ch": "ch10",
+  "sid": "s:ch10:ghyljt:1",
+  "who": "",
+  "text": "我打开一看，全是我的名字。后脊梁都凉了。",
+  "audio_id": "393",
+  "narr": true
+ },
+ {
+  "n": 224,
+  "pc": 295,
+  "ch": "ch10",
+  "sid": "s:ch10:1q5t944:1",
+  "who": "曹宇航",
+  "text": "我一开始还以为，是阿姨您。",
+  "audio_id": "104",
+  "narr": false
+ },
+ {
+  "n": 225,
+  "pc": 296,
+  "ch": "ch10",
+  "sid": "s:ch10:16fiuyo:1",
+  "who": "阿姨",
+  "text": "你能不能别把我讲得跟个坏人似的？我就负责替她收着。",
+  "audio_id": "176",
+  "narr": false
+ },
+ {
+  "n": 226,
+  "pc": 299,
+  "ch": "ch10",
+  "sid": "s:ch10:qy28m7:1",
+  "who": "曹宇航",
+  "text": "……是你？",
+  "audio_id": "106",
+  "narr": false
+ },
+ {
+  "n": 227,
+  "pc": 300,
+  "ch": "ch10",
+  "sid": "s:ch10:3olc7b:1",
+  "who": "范思琪",
+  "text": "是我。",
+  "audio_id": "255",
+  "narr": false
+ },
+ {
+  "n": 228,
+  "pc": 301,
+  "ch": "ch10",
+  "sid": "s:ch10:1p7lvh:1",
+  "who": "曹宇航",
+  "text": "我替你扫了一个礼拜的楼道。",
+  "audio_id": "108",
+  "narr": false
+ },
+ {
+  "n": 229,
+  "pc": 302,
+  "ch": "ch10",
+  "sid": "s:ch10:19j7by3:1",
+  "who": "范思琪",
+  "text": "我不是给你买烤肠了吗？",
+  "audio_id": "229",
+  "narr": false
+ },
+ {
+  "n": 230,
+  "pc": 303,
+  "ch": "ch10",
+  "sid": "s:ch10:1upu0g9:1",
+  "who": "曹宇航",
+  "text": "那罚完我，后来咋还接着丢呢？",
+  "audio_id": "110",
+  "narr": false
+ },
+ {
+  "n": 231,
+  "pc": 304,
+  "ch": "ch10",
+  "sid": "s:ch10:179rky0:1",
+  "who": "范思琪",
+  "text": "后来我就不敢揭了。我等人家值日的收拾教室，我跟人家要。我说：这张给我吧，我当草稿纸。",
+  "audio_id": "230",
+  "narr": false
+ },
+ {
+  "n": 232,
+  "pc": 305,
+  "ch": "ch10",
+  "sid": "s:ch10:1ksxdym:1",
+  "who": "曹宇航",
+  "text": "那你揭它干啥呀？",
+  "audio_id": "112",
+  "narr": false
+ },
+ {
+  "n": 233,
+  "pc": 306,
+  "ch": "ch10",
+  "sid": "s:ch10:3yewec:1",
+  "who": "范思琪",
+  "text": "每回名单贴出来，别人都是先找自己在哪屋。",
+  "audio_id": "231",
+  "narr": false
+ },
+ {
+  "n": 234,
+  "pc": 307,
+  "ch": "ch10",
+  "sid": "s:ch10:1o1mo2a:1",
+  "who": "范思琪",
+  "text": "我是先上四楼，从第二十一考场开始，挨个门口找。",
+  "audio_id": "232",
+  "narr": false
+ },
+ {
+  "n": 235,
+  "pc": 308,
+  "ch": "ch10",
+  "sid": "s:ch10:2jkwfk:1",
+  "who": "范思琪",
+  "text": "他那屋没有他，我就高兴——说明他又往前走了。",
+  "audio_id": "233",
+  "narr": false
+ },
+ {
+  "n": 236,
+  "pc": 309,
+  "ch": "ch10",
+  "sid": "s:ch10:1vj5qmg:1",
+  "who": "范思琪",
+  "text": "找着了，我就在他名字底下画一道线。",
+  "audio_id": "234",
+  "narr": false
+ },
+ {
+  "n": 237,
+  "pc": 310,
+  "ch": "ch10",
+  "sid": "s:ch10:hc7pdf:1",
+  "who": "范思琪",
+  "text": "考完试，我怕让人当废纸给扔了，就给带回家了。",
+  "audio_id": "235",
+  "narr": false
+ },
+ {
+  "n": 238,
+  "pc": 311,
+  "ch": "ch10",
+  "sid": "s:ch10:1gekf2u:1",
+  "who": "曹宇航",
+  "text": "我数了二十二张。可我记得，两年半一共考了二十三回啊。",
+  "audio_id": "118",
+  "narr": false
+ },
+ {
+  "n": 239,
+  "pc": 312,
+  "ch": "ch10",
+  "sid": "s:ch10:o0x4hf:1",
+  "who": "范思琪",
+  "text": "少的那张，是你阑尾炎那回。那天我在医院呢，没顾上。",
+  "audio_id": "236",
+  "narr": false
+ },
+ {
+  "n": 240,
+  "pc": 314,
+  "ch": "ch10",
+  "sid": "s:ch10:yh2ewe:1",
+  "who": "曹宇航",
+  "text": "我那会儿还以为，我追你，你一点都不知道呢。",
+  "audio_id": "120",
+  "narr": false
+ },
+ {
+  "n": 241,
+  "pc": 315,
+  "ch": "ch10",
+  "sid": "s:ch10:7ilcid:1",
+  "who": "范思琪",
+  "text": "我知道。我天天在前头，数着你还差几个屋。",
+  "audio_id": "237",
+  "narr": false
+ },
+ {
+  "n": 242,
+  "pc": 316,
+  "ch": "ch10",
+  "sid": "s:ch10:r1awra:1",
+  "who": "",
+  "text": "我一张一张往下翻。最底下那张，是我让她抄我的那天。",
+  "audio_id": "394",
+  "narr": true
+ },
+ {
+  "n": 243,
+  "pc": 317,
+  "ch": "ch10",
+  "sid": "s:ch10:prk38h:1",
+  "who": "曹宇航",
+  "text": "不对啊。那天咱俩才刚见面。你揭我名字干啥？",
+  "audio_id": "122",
+  "narr": false
+ },
+ {
+  "n": 244,
+  "pc": 318,
+  "ch": "ch10",
+  "sid": "s:ch10:16ozbr4:1",
+  "who": "范思琪",
+  "text": "你把校服给我堵窗户了，自己冻了一上午。我就想：这个人叫什么，我得记住。",
+  "audio_id": "238",
+  "narr": false
+ },
+ {
+  "n": 245,
+  "pc": 320,
+  "ch": "ch10",
+  "sid": "s:ch10:pnibya:1",
+  "who": "",
+  "text": "后来我又发现，这二十二张里头，有三张跟别的不一样。",
+  "audio_id": "395",
+  "narr": true
+ },
+ {
+  "n": 246,
+  "pc": 321,
+  "ch": "ch10",
+  "sid": "s:ch10:1wcga5z:1",
+  "who": "",
+  "text": "别的都只在我名字底下划了一道线。这三张，划了两道。还有一道，划在她自己名字底下。",
+  "audio_id": "396",
+  "narr": true
+ },
+ {
+  "n": 247,
+  "pc": 323,
+  "ch": "ch10",
+  "sid": "s:ch10:1kkhghk:1",
+  "who": "范思琪",
+  "text": "因为两年半，我俩坐同一个考场，一共就坐过三回。",
+  "audio_id": "239",
+  "narr": false
+ },
+ {
+  "n": 248,
+  "pc": 324,
+  "ch": "ch10",
+  "sid": "s:ch10:1u9wc5h:1",
+  "who": "范思琪",
+  "text": "头一回，是我俩刚见面，他让我抄他的。",
+  "audio_id": "240",
+  "narr": false
+ },
+ {
+  "n": 249,
+  "pc": 325,
+  "ch": "ch10",
+  "sid": "s:ch10:1811c3z:1",
+  "who": "范思琪",
+  "text": "第二回，是我俩都掉回二十一考场，他给我堵窗户。",
+  "audio_id": "241",
+  "narr": false
+ },
+ {
+  "n": 250,
+  "pc": 326,
+  "ch": "ch10",
+  "sid": "s:ch10:3rdktm:1",
+  "who": "范思琪",
+  "text": "第三回，是他考进第一考场。我在他桌角写——你怎么才来。",
+  "audio_id": "242",
+  "narr": false
+ },
+ {
+  "n": 251,
+  "pc": 329,
+  "ch": "ch10",
+  "sid": "s:ch10:i67ka8:1",
+  "who": "",
+  "text": "后来——毕业后的第七个秋天。",
+  "audio_id": "397",
+  "narr": true
+ },
+ {
+  "n": 252,
+  "pc": 330,
+  "ch": "ch10",
+  "sid": "s:ch10:107rd12:1",
+  "who": "",
+  "text": "学校换新课桌，旧的往外卖，十五块钱一张。",
+  "audio_id": "398",
+  "narr": true
+ },
+ {
+  "n": 253,
+  "pc": 331,
+  "ch": "ch10",
+  "sid": "s:ch10:qz4uwy:1",
+  "who": "",
+  "text": "我同桌给我打电话。我赶紧去，把我那张桌子给买回来了。",
+  "audio_id": "399",
+  "narr": true
+ },
+ {
+  "n": 254,
+  "pc": 332,
+  "ch": "ch10",
+  "sid": "s:ch10:1yodvu4:1",
+  "who": "",
+  "text": "桌子腿还是晃。",
+  "audio_id": "400",
+  "narr": true
+ },
+ {
+  "n": 255,
+  "pc": 334,
+  "ch": "ch10",
+  "sid": "s:ch10:1ol4b9j:1",
+  "who": "",
+  "text": "我把它摆在家里窗户底下，擦干净，在桌角上，用铅笔一笔一笔地写——",
+  "audio_id": "401",
+  "narr": true
+ },
+ {
+  "n": 256,
+  "pc": 335,
+  "ch": "ch10",
+  "sid": "s:ch10:1sbxver:1",
+  "who": "",
+  "text": "“范思琪，你愿意嫁给我吗？”",
+  "audio_id": "402",
+  "narr": true
+ },
+ {
+  "n": 257,
+  "pc": 336,
+  "ch": "ch10",
+  "sid": "s:ch10:rdwhoq:1",
+  "who": "",
+  "text": "“A. 不愿意　　B. 再想想　　C. 愿意”",
+  "audio_id": "403",
+  "narr": true
+ },
+ {
+  "n": 258,
+  "pc": 337,
+  "ch": "ch10",
+  "sid": "s:ch10:1betout:1",
+  "who": "",
+  "text": "那天她下班回家，一进门，就站在了我身后。",
+  "audio_id": "404",
+  "narr": true
+ },
+ {
+  "n": 259,
+  "pc": 340,
+  "ch": "ch10",
+  "sid": "s:ch10:1v4mx68:1",
+  "who": "曹宇航",
+  "text": "你选C？我当年蒙的C，可没对过啊。",
+  "audio_id": "171",
+  "narr": false
+ },
+ {
+  "n": 260,
+  "pc": 341,
+  "ch": "ch10",
+  "sid": "s:ch10:1e00ez4:1",
+  "who": "范思琪",
+  "text": "我知道。",
+  "audio_id": "243",
+  "narr": false
+ },
+ {
+  "n": 261,
+  "pc": 342,
+  "ch": "ch10",
+  "sid": "s:ch10:rpewmk:1",
+  "who": "",
+  "text": "她弯腰把铅笔拿起来，在那个C上头，打了个勾。",
+  "audio_id": "405",
+  "narr": true
+ },
+ {
+  "n": 262,
+  "pc": 343,
+  "ch": "ch10",
+  "sid": "s:ch10:16t274m:1",
+  "who": "范思琪",
+  "text": "“这回对了。”",
+  "audio_id": "406",
+  "narr": false
+ },
+ {
+  "n": 263,
+  "pc": 344,
+  "ch": "ch10",
+  "sid": "s:ch10:1hhvkv7:1",
+  "who": "",
+  "text": "再后来——二零二三年十月。",
+  "audio_id": "407",
+  "narr": true
+ },
+ {
+  "n": 264,
+  "pc": 347,
+  "ch": "ch10",
+  "sid": "s:ch10:ny3tff:1",
+  "who": "",
+  "text": "我俩办了婚礼。",
+  "audio_id": "408",
+  "narr": true
+ },
+ {
+  "n": 265,
+  "pc": 348,
+  "ch": "ch10",
+  "sid": "s:ch10:ges91w:1",
+  "who": "",
+  "text": "敬酒的时候，我同桌还问我：“你俩到底是谁追的谁？”",
+  "audio_id": "409",
+  "narr": true
+ },
+ {
+  "n": 266,
+  "pc": 354,
+  "ch": "ch10",
+  "sid": "s:ch1:hkz3ci:1",
+  "who": "",
+  "text": "我把校服脱下来，塞那条缝里给她堵上了。里头就剩一件毛衣，胳膊肘那儿还破了个洞，冻得一上午都在流鼻涕。",
+  "audio_id": "410",
+  "narr": true
+ },
+ {
+  "n": 267,
+  "pc": 357,
+  "ch": "ch10",
+  "sid": "s:ch1:903vx:1",
+  "who": "",
+  "text": "我把卷子立起来挡在她侧面。她看了我一眼：“……你的卷子透了风，我更看不清题了。”",
+  "audio_id": "411",
+  "narr": true
+ },
+ {
+  "n": 268,
+  "pc": 358,
+  "ch": "ch10",
+  "sid": "s:ch1:148a8hx:1",
+  "who": "",
+  "text": "最后我还是把校服脱下来，塞进了窗缝。",
+  "audio_id": "412",
+  "narr": true
+ },
+ {
+  "n": 269,
+  "pc": 360,
+  "ch": "ch10",
+  "sid": "s:ch1:eao5yw:1",
+  "who": "",
+  "text": "里头就剩一件毛衣，胳膊肘那儿还破了个洞，冻得一上午都在流鼻涕。",
+  "audio_id": "413",
+  "narr": true
+ },
+ {
+  "n": 270,
+  "pc": 363,
+  "ch": "ch10",
+  "sid": "s:ch1:1vqrf5f:1",
+  "who": "",
+  "text": "我低下头继续做题。她缩着脖子，打了三个喷嚏。",
+  "audio_id": "414",
+  "narr": true
+ },
+ {
+  "n": 271,
+  "pc": 364,
+  "ch": "ch10",
+  "sid": "s:ch1:1mfk58i:1",
+  "who": "",
+  "text": "打到第三个，我还是没忍住，把校服脱下来塞进了窗缝。",
+  "audio_id": "415",
+  "narr": true
+ },
+ {
+  "n": 272,
+  "pc": 366,
+  "ch": "ch10",
+  "sid": "s:ch1:eao5yw:2",
+  "who": "",
+  "text": "里头就剩一件毛衣，胳膊肘那儿还破了个洞，冻得一上午都在流鼻涕。",
+  "audio_id": "413",
+  "narr": true
+ },
+ {
+  "n": 273,
+  "pc": 369,
+  "ch": "ch10",
+  "sid": "s:ch2:dziw36:1",
+  "who": "",
+  "text": "她没理我，拿过去就喝了。我也没拦着。",
+  "audio_id": "416",
+  "narr": true
+ },
+ {
+  "n": 274,
+  "pc": 372,
+  "ch": "ch10",
+  "sid": "s:ch2:40sjob:1",
+  "who": "",
+  "text": "她接过去喝了一口，表情有点微妙：“……凉的，也没放糖。”",
+  "audio_id": "417",
+  "narr": true
+ },
+ {
+  "n": 275,
+  "pc": 375,
+  "ch": "ch10",
+  "sid": "s:ch2:cb7zvn:1",
+  "who": "",
+  "text": "我走出三步，又折回来了。豆浆还在她手里。",
+  "audio_id": "418",
+  "narr": true
+ },
+ {
+  "n": 276,
+  "pc": 376,
+  "ch": "ch10",
+  "sid": "s:ch2:76c41k:1",
+  "who": "",
+  "text": "“凉的，也没放糖。”她点评道。",
+  "audio_id": "419",
+  "narr": true
+ },
+ {
+  "n": 277,
+  "pc": 379,
+  "ch": "ch10",
+  "sid": "s:ch3:1jad723:1",
+  "who": "",
+  "text": "我在桌角认认真真写了两个字：加油。",
+  "audio_id": "420",
+  "narr": true
+ },
+ {
+  "n": 278,
+  "pc": 382,
+  "ch": "ch10",
+  "sid": "s:ch3:1okvss4:1",
+  "who": "",
+  "text": "第二天她回了我一行：“知道。走错屋的那个。”",
+  "audio_id": "421",
+  "narr": true
+ },
+ {
+  "n": 279,
+  "pc": 385,
+  "ch": "ch10",
+  "sid": "s:ch3:1t2j7pe:1",
+  "who": "",
+  "text": "我画了个歪歪扭扭的笑脸。她回：“还挺圆。”",
+  "audio_id": "422",
+  "narr": true
+ },
+ {
+  "n": 280,
+  "pc": 388,
+  "ch": "ch10",
+  "sid": "s:ch4:8qbklu:1",
+  "who": "范思琪",
+  "text": "第十考场咋了？第十考场不让买烤肠？",
+  "audio_id": "244",
+  "narr": false
+ },
+ {
+  "n": 281,
+  "pc": 391,
+  "ch": "ch10",
+  "sid": "s:ch4:a2rakb:1",
+  "who": "范思琪",
+  "text": "耽误我学习？你先看看你自己上次考多少。",
+  "audio_id": "423",
+  "narr": false
+ },
+ {
+  "n": 282,
+  "pc": 392,
+  "ch": "ch10",
+  "sid": "s:ch4:oblc5s:1",
+  "who": "",
+  "text": "……她说得对。",
+  "audio_id": "424",
+  "narr": true
+ },
+ {
+  "n": 283,
+  "pc": 395,
+  "ch": "ch10",
+  "sid": "s:ch4:nf53e4:1",
+  "who": "范思琪",
+  "text": "你往卷子上蒙个C，还让我抄的时候，可不害羞。",
+  "audio_id": "246",
+  "narr": false
+ },
+ {
+  "n": 284,
+  "pc": 398,
+  "ch": "ch10",
+  "sid": "s:ch4:5158:1",
+  "who": "范思琪",
+  "text": "“那说好了。少一天，我就自己把两根都吃了。”",
+  "audio_id": "425",
+  "narr": false
+ },
+ {
+  "n": 285,
+  "pc": 401,
+  "ch": "ch10",
+  "sid": "s:ch4:12yqczj:1",
+  "who": "",
+  "text": "她哼了一声，张嘴咬掉了我手里那根肠的一大口。",
+  "audio_id": "426",
+  "narr": true
+ },
+ {
+  "n": 286,
+  "pc": 404,
+  "ch": "ch10",
+  "sid": "s:ch4:1qnz4fk:1",
+  "who": "范思琪",
+  "text": "“行。那祝你天天作业多。”",
+  "audio_id": "427",
+  "narr": false
+ },
+ {
+  "n": 287,
+  "pc": 407,
+  "ch": "ch10",
+  "sid": "s:ch4:6mjqvy:1",
+  "who": "范思琪",
+  "text": "“行。那我也两根。”",
+  "audio_id": "428",
+  "narr": false
+ },
+ {
+  "n": 288,
+  "pc": 410,
+  "ch": "ch10",
+  "sid": "s:ch4:1yuhiwg:1",
+  "who": "范思琪",
+  "text": "“馒头没有肠。”",
+  "audio_id": "429",
+  "narr": false
+ },
+ {
+  "n": 289,
+  "pc": 411,
+  "ch": "ch10",
+  "sid": "s:ch4:tykf2t:1",
+  "who": "",
+  "text": "她把肠收回去，自己咬了一口。",
+  "audio_id": "430",
+  "narr": true
+ },
+ {
+  "n": 290,
+  "pc": 414,
+  "ch": "ch10",
+  "sid": "s:ch4:o2kkvr:1",
+  "who": "",
+  "text": "她叹了口气：“曹宇航，你这人真是一点儿都不浪漫。”",
+  "audio_id": "431",
+  "narr": true
+ },
+ {
+  "n": 291,
+  "pc": 417,
+  "ch": "ch10",
+  "sid": "s:ch4:lpxryz:1",
+  "who": "",
+  "text": "她愣了一下，耳根有点红：“谁问你这个了。”",
+  "audio_id": "432",
+  "narr": true
+ },
+ {
+  "n": 292,
+  "pc": 420,
+  "ch": "ch10",
+  "sid": "s:ch4:m27jks:1",
+  "who": "范思琪",
+  "text": "“也是。先把这一步走完。”",
+  "audio_id": "433",
+  "narr": false
+ },
+ {
+  "n": 293,
+  "pc": 423,
+  "ch": "ch10",
+  "sid": "s:ch4:15mmvjh:1",
+  "who": "范思琪",
+  "text": "“那我把摊子包下来。”",
+  "audio_id": "434",
+  "narr": false
+ },
+ {
+  "n": 294,
+  "pc": 426,
+  "ch": "ch10",
+  "sid": "s:ch5:nho1vw:1",
+  "who": "",
+  "text": "她愣了一下，笤帚差点抡我身上。",
+  "audio_id": "435",
+  "narr": true
+ },
+ {
+  "n": 295,
+  "pc": 427,
+  "ch": "ch10",
+  "sid": "s:ch5:b6lax6:1",
+  "who": "范思琪",
+  "text": "……曹宇航。你再说一遍？",
+  "audio_id": "247",
+  "narr": false
+ },
+ {
+  "n": 296,
+  "pc": 430,
+  "ch": "ch10",
+  "sid": "s:ch5:13330sh:1",
+  "who": "范思琪",
+  "text": "“那你可得好好找。”",
+  "audio_id": "248",
+  "narr": false
+ },
+ {
+  "n": 297,
+  "pc": 433,
+  "ch": "ch10",
+  "sid": "s:ch5:1wpdeyf:1",
+  "who": "范思琪",
+  "text": "“……你猜得还挺准。”",
+  "audio_id": "249",
+  "narr": false
+ },
+ {
+  "n": 298,
+  "pc": 436,
+  "ch": "ch10",
+  "sid": "s:ch6:e9kna:1",
+  "who": "",
+  "text": "我寻思是早饭吃坏了。忍一忍，先把试考了再说。",
+  "audio_id": "436",
+  "narr": true
+ },
+ {
+  "n": 299,
+  "pc": 437,
+  "ch": "ch10",
+  "sid": "s:ch6:1r7onjl:1",
+  "who": "",
+  "text": "我扶着墙往楼上挪，还没走到考场门口，人就疼得蹲下了。",
+  "audio_id": "437",
+  "narr": true
+ },
+ {
+  "n": 300,
+  "pc": 440,
+  "ch": "ch10",
+  "sid": "s:ch6:50p904:1",
+  "who": "",
+  "text": "我扶着墙往楼上挪。还没走到考场门口，人就蹲下了。",
+  "audio_id": "438",
+  "narr": true
+ },
+ {
+  "n": 301,
+  "pc": 443,
+  "ch": "ch10",
+  "sid": "s:ch6:bwavj1:1",
+  "who": "",
+  "text": "我扶着墙往楼下走，想去办公室找老师。刚拐过楼梯口，就被一只手拽住了。",
+  "audio_id": "439",
+  "narr": true
+ },
+ {
+  "n": 302,
+  "pc": 446,
+  "ch": "ch10",
+  "sid": "s:ch9:1us17v3:1",
+  "who": "范思琪",
+  "text": "“你看，他自己都认了。”",
+  "audio_id": "250",
+  "narr": false
+ },
+ {
+  "n": 303,
+  "pc": 449,
+  "ch": "ch10",
+  "sid": "s:ch9:6xmsin:1",
+  "who": "范思琪",
+  "text": "“行。你说了算。”",
+  "audio_id": "251",
+  "narr": false
+ },
+ {
+  "n": 304,
+  "pc": 452,
+  "ch": "ch10",
+  "sid": "s:ch9:1vna9c0:1",
+  "who": "",
+  "text": "我站在煎饼摊边上，跟她说：“范思琪，我喜欢你。”",
+  "audio_id": "440",
+  "narr": true
+ },
+ {
+  "n": 305,
+  "pc": 453,
+  "ch": "ch10",
+  "sid": "s:ch9:vyyq65:1",
+  "who": "",
+  "text": "她愣了一下，手还攥着书包带子，还没来得及开口——",
+  "audio_id": "441",
+  "narr": true
+ },
+ {
+  "n": 306,
+  "pc": 456,
+  "ch": "ch10",
+  "sid": "s:ch9:1qv99p2:1",
+  "who": "",
+  "text": "话到嘴边，我憋出来一句：“……加肠不？”",
+  "audio_id": "442",
+  "narr": true
+ },
+ {
+  "n": 307,
+  "pc": 457,
+  "ch": "ch10",
+  "sid": "s:ch9:1g2zdna:1",
+  "who": "范思琪",
+  "text": "“……曹宇航。”",
+  "audio_id": "252",
+  "narr": false
+ },
+ {
+  "n": 308,
+  "pc": 458,
+  "ch": "ch10",
+  "sid": "s:ch9:1mod3ku:1",
+  "who": "",
+  "text": "她深吸一口气，把脸别过去，又转回来。",
+  "audio_id": "443",
+  "narr": true
+ },
+ {
+  "n": 309,
+  "pc": 459,
+  "ch": "ch10",
+  "sid": "s:ch9:bxzly2:1",
+  "who": "范思琪",
+  "text": "“我喜欢你。行了吧？我先说的。”",
+  "audio_id": "253",
+  "narr": false
+ },
+ {
+  "n": 310,
+  "pc": 460,
+  "ch": "ch10",
+  "sid": "s:ch9:1fji3fu:1",
+  "who": "",
+  "text": "我愣在原地，一个字都蹦不出来。摊煎饼的大姐先抬起了头——",
+  "audio_id": "444",
+  "narr": true
+ },
+ {
+  "n": 311,
+  "pc": 463,
+  "ch": "ch10",
+  "sid": "s:ch9:1uchuqp:1",
+  "who": "范思琪",
+  "text": "“曹宇航！这个时候你问我考得怎么样？！”",
+  "audio_id": "254",
+  "narr": false
+ },
+ {
+  "n": 312,
+  "pc": 464,
+  "ch": "ch10",
+  "sid": "s:ch9:7u5jmo:1",
+  "who": "",
+  "text": "她一吼，我脑子里的词全回来了。我赶紧补了一句：“范思琪，我喜欢你。”",
+  "audio_id": "445",
+  "narr": true
+ },
+ {
+  "n": 313,
+  "pc": 465,
+  "ch": "ch10",
+  "sid": "s:ch9:2q5re5:1",
+  "who": "",
+  "text": "这回轮到她愣住了，咬着嘴唇，眼睛一下就红了——",
+  "audio_id": "446",
+  "narr": true
+ },
+ {
+  "n": 314,
+  "pc": 468,
+  "ch": "ch10",
+  "sid": "s:ch10:18j2t4m:1",
+  "who": "阿姨",
+  "text": "“你再想想。我要是想害你，还用得着把这一袋子留到今天？”",
+  "audio_id": "177",
+  "narr": false
+ },
+ {
+  "n": 315,
+  "pc": 471,
+  "ch": "ch10",
+  "sid": "s:ch10:11dqg1s:1",
+  "who": "范思琪",
+  "text": "“是我。”",
+  "audio_id": "255",
+  "narr": false
+ },
+ {
+  "n": 316,
+  "pc": 474,
+  "ch": "ch10",
+  "sid": "s:ch10:1qbdbib:1",
+  "who": "同桌",
+  "text": "“我？我连自己坐哪屋都得找半天！”",
+  "audio_id": "144",
+  "narr": false
+ },
+ {
+  "n": 317,
+  "pc": 475,
+  "ch": "ch10",
+  "sid": "s:ch10:ou6g89:1",
+  "who": "阿姨",
+  "text": "“小曹，你再想想——那两年半，谁天天盯着考场名单看？”",
+  "audio_id": "178",
+  "narr": false
+ },
+ {
+  "n": 318,
+  "pc": 478,
+  "ch": "ch10",
+  "sid": "s:ch10:1pk4jbh:1",
+  "who": "戴眼镜的男生",
+  "text": "“我连头发都不敢不剪了，还揭名单？”",
+  "audio_id": "146",
+  "narr": false
+ },
+ {
+  "n": 319,
+  "pc": 479,
+  "ch": "ch10",
+  "sid": "s:ch10:zazuv8:1",
+  "who": "",
+  "text": "阿姨叹了口气，往范思琪那边努了努嘴。",
+  "audio_id": "447",
+  "narr": true
+ },
+ {
+  "n": 320,
+  "pc": 482,
+  "ch": "ch10",
+  "sid": "s:ch10:15wmjm5:1",
+  "who": "范思琪",
+  "text": "“曹宇航，你想好了再说。”",
+  "audio_id": "256",
+  "narr": false
+ },
+ {
+  "n": 321,
+  "pc": 485,
+  "ch": "ch10",
+  "sid": "s:ch10:1h2atnw:1",
+  "who": "范思琪",
+  "text": "“再想？今晚沙发挺宽的，你先去那儿想。”",
+  "audio_id": "257",
+  "narr": false
+ },
+ {
+  "n": 322,
+  "pc": 488,
+  "ch": "ch10",
+  "sid": "s:ch10:c62w8t:1",
+  "who": "范思琪",
+  "text": "“我选C。”",
+  "audio_id": "258",
+  "narr": false
+ },
+ {
+  "n": 323,
+  "pc": 491,
+  "ch": "ch10",
+  "sid": "s:ch10:fggbyk:1",
+  "who": "曹宇航",
+  "text": "“那还用问？我追的。我追了二十个考场。”",
+  "audio_id": "150",
+  "narr": false
+ },
+ {
+  "n": 324,
+  "pc": 492,
+  "ch": "ch10",
+  "sid": "s:ch10:q3kj24:1",
+  "who": "范思琪",
+  "text": "“嗯，你追的。”",
+  "audio_id": "259",
+  "narr": false
+ },
+ {
+  "n": 325,
+  "pc": 493,
+  "ch": "ch10",
+  "sid": "s:ch10:a83yiv:1",
+  "who": "曹宇航",
+  "text": "“你今天咋不跟我争了？”",
+  "audio_id": "152",
+  "narr": false
+ },
+ {
+  "n": 326,
+  "pc": 494,
+  "ch": "ch10",
+  "sid": "s:ch10:tdc4s3:1",
+  "who": "范思琪",
+  "text": "“那袋子纸可是我攒的。你不是爱吹吗？让你吹一辈子。”",
+  "audio_id": "260",
+  "narr": false
+ },
+ {
+  "n": 327,
+  "pc": 497,
+  "ch": "ch10",
+  "sid": "s:ch10:1iburde:1",
+  "who": "",
+  "text": "她端着酒杯的手顿了一下，笑了。",
+  "audio_id": "448",
+  "narr": true
+ },
+ {
+  "n": 328,
+  "pc": 498,
+  "ch": "ch10",
+  "sid": "s:ch10:v8eg8r:1",
+  "who": "范思琪",
+  "text": "“行啊。那你把刚才那袋纸还我。”",
+  "audio_id": "261",
+  "narr": false
+ },
+ {
+  "n": 329,
+  "pc": 499,
+  "ch": "ch10",
+  "sid": "s:ch10:vdvr0:1",
+  "who": "曹宇航",
+  "text": "“……我追的。我追了二十个考场，还不行吗。”",
+  "audio_id": "155",
+  "narr": false
+ },
+ {
+  "n": 330,
+  "pc": 500,
+  "ch": "ch10",
+  "sid": "s:ch10:1d3r89x:1",
+  "who": "范思琪",
+  "text": "“这还差不多。那袋子纸可是我攒的——让你吹一辈子。”",
+  "audio_id": "262",
+  "narr": false
+ },
+ {
+  "n": 331,
+  "pc": 503,
+  "ch": "ch10",
+  "sid": "s:ch10:1cq81z:1",
+  "who": "范思琪",
+  "text": "“谁跟你互相追。”",
+  "audio_id": "263",
+  "narr": false
+ },
+ {
+  "n": 332,
+  "pc": 504,
+  "ch": "ch10",
+  "sid": "s:ch10:17xn4sx:1",
+  "who": "阿姨",
+  "text": "“什么互相追。明明是她先偷偷把人家名字画进名单里的。”",
+  "audio_id": "179",
+  "narr": false
+ },
+ {
+  "n": 333,
+  "pc": 505,
+  "ch": "ch10",
+  "sid": "s:ch10:13u96uf:1",
+  "who": "范思琪",
+  "text": "“妈！”",
+  "audio_id": "264",
+  "narr": false
+ },
+ {
+  "n": 334,
+  "pc": 506,
+  "ch": "ch10",
+  "sid": "s:ch10:1noz6lc:1",
+  "who": "曹宇航",
+  "text": "“行行行，我追的，我追的。”",
+  "audio_id": "160",
+  "narr": false
+ },
+ {
+  "n": 335,
+  "pc": 507,
+  "ch": "ch10",
+  "sid": "s:ch10:1d3r89x:2",
+  "who": "范思琪",
+  "text": "“这还差不多。那袋子纸可是我攒的——让你吹一辈子。”",
+  "audio_id": "262",
+  "narr": false
+ }
+]
