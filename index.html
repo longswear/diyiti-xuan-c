@@ -4,7 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0c152b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="第一题选C">
+<meta name="screen-orientation" content="landscape">
+<meta name="x5-orientation" content="landscape">
+<meta name="x5-fullscreen" content="true">
 <title>第一题选C · 高中那帮人·曹宇航</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c8442e'/%3E%3Ctext x='32' y='47' font-size='44' text-anchor='middle' fill='%23fffdf7' font-family='serif' font-weight='700'%3EC%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://miaoda.feishu.cn">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Ma+Shan+Zheng&display=swap">
@@ -89,7 +98,16 @@ img{user-select:none;-webkit-user-drag:none}
 .ts-btn.primary:hover{background:linear-gradient(180deg,#d25a4b,#b33c31)}
 .ts-foot{position:absolute;left:clamp(22px,5vw,72px);right:clamp(22px,5vw,72px);bottom:clamp(14px,2.4vh,26px);
   display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#9fb2d6;font-size:clamp(10.5px,1vw,13px);letter-spacing:.04em}
+.ts-foot-l{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 #tsProgress{color:#e7c98d;font-weight:600;letter-spacing:.08em}
+.ts-install{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;
+  border:1px solid rgba(224,166,74,.55);background:rgba(12,22,46,.55);color:#ffe1a6;
+  font-size:11.5px;font-weight:700;letter-spacing:.08em;cursor:pointer;backdrop-filter:blur(4px);
+  transition:background .15s ease,color .15s ease,transform .15s ease}
+.ts-install::before{content:"";width:6px;height:6px;border-radius:50%;background:#e7c98d;box-shadow:0 0 0 3px rgba(231,201,141,.16)}
+.ts-install:hover{background:rgba(224,166,74,.24);color:#fff6e2;transform:translateY(-1px)}
+.ts-install:active{transform:translateY(0)}
+.ts-install[hidden]{display:none !important}
 
 @media (max-aspect-ratio: 1/1), (max-width: 720px){
   .ts-inner{justify-content:flex-end;padding-bottom:clamp(78px,13vh,120px)}
@@ -532,6 +550,46 @@ button, a, input, label, .opt, .ts-btn, .qbtn, .hud-pill, .icon-btn{touch-action
   .ts-btn{font-size:13px;padding:6px 10px}
 }
 
+/* ============================================================
+   v7：手机仅横屏（竖屏旋转引导）+ PWA 安装引导
+   ============================================================ */
+#rotateGate{display:none}
+body.rotate-locked{overflow:hidden;background:#0c152b}
+body.rotate-locked #app{display:none !important}
+body.rotate-locked #rotateGate{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;
+  padding:max(24px,env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(24px,env(safe-area-inset-left));
+  background:radial-gradient(760px 520px at 50% 22%, #26375f 0%, #0c152b 62%, #070d1c 100%);
+  color:#f8f2e2;text-align:center}
+.rg-inner{max-width:340px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.rg-phone{position:relative;width:58px;height:102px;border:3px solid #f6ead0;border-radius:13px;
+  box-shadow:0 0 0 7px rgba(246,234,208,.07),0 14px 28px rgba(0,0,0,.35);
+  animation:rgTilt 2.8s ease-in-out infinite;transform-origin:50% 50%}
+.rg-phone::before{content:"";position:absolute;left:50%;top:7px;width:18px;height:3px;border-radius:2px;background:rgba(246,234,208,.65);transform:translateX(-50%)}
+.rg-phone::after{content:"C";position:absolute;left:0;right:0;top:18px;bottom:8px;display:flex;align-items:center;justify-content:center;
+  font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:42px;color:#ff7461;line-height:1}
+@keyframes rgTilt{
+  0%,16%{transform:rotate(0deg)}
+  52%,84%{transform:rotate(-90deg)}
+  100%{transform:rotate(-90deg)}
+}
+.rg-tag{display:inline-flex;align-items:center;gap:8px;padding:5px 13px;border:1px solid rgba(224,166,74,.55);border-radius:999px;
+  color:#e7c98d;font-size:11px;font-weight:700;letter-spacing:.16em}
+.rg-title{font-family:var(--font-hand);font-weight:400;font-size:clamp(28px,8vw,36px);line-height:1.25;margin:2px 0 0;letter-spacing:.08em;color:#fbf6e8;
+  text-shadow:0 3px 0 rgba(12,20,42,.5)}
+.rg-desc{margin:0;color:#b9c8e6;font-size:13.5px;line-height:1.9;letter-spacing:.03em}
+@media (prefers-reduced-motion: reduce){ .rg-phone{animation:none;transform:rotate(-90deg)} }
+
+.install-body p{margin:4px 0 8px;font-size:14.5px;line-height:1.8;color:#2a3c66}
+.install-body ul{margin:6px 0 10px;padding-left:20px;color:#2a3c66;font-size:14px;line-height:1.9}
+.install-body li{margin:2px 0}
+.install-body .install-note{margin:10px 0 2px;padding:9px 12px;border-radius:10px;background:rgba(28,47,94,.07);
+  color:#5c6d92;font-size:12.5px;line-height:1.75}
+@media (max-height: 500px) and (orientation: landscape){
+  .ts-foot-l{gap:8px}
+  .ts-install{font-size:9.5px;padding:3px 8px;gap:4px}
+  .ts-install::before{width:5px;height:5px}
+}
+
 </style>
 </head>
 <body>
@@ -595,7 +653,10 @@ button, a, input, label, .opt, .ts-btn, .qbtn, .hud-pill, .icon-btn{touch-action
       </nav>
     </div>
     <div class="ts-foot">
-      <span id="tsProgress">结局 0/3 · 线索 0/8</span>
+      <div class="ts-foot-l">
+        <span id="tsProgress">结局 0/3 · 线索 0/8</span>
+        <button class="ts-install" id="btnInstall" type="button" hidden>安装到桌面</button>
+      </div>
       <span class="ts-credit">改编自抖音 @愿山海可平《高中那帮人·曹宇航》上/下集 · 非官方同人互动改编</span>
     </div>
   </section>
@@ -785,7 +846,32 @@ button, a, input, label, .opt, .ts-btn, .qbtn, .hud-pill, .icon-btn{touch-action
     </div>
   </div>
 
+  <div class="modal" id="modalInstall">
+    <div class="sheet" style="width:min(480px,92vw)">
+      <div class="sheet-head"><div class="sheet-title">安装到桌面<small>INSTALL APP</small></div><button class="sheet-close" data-close>×</button></div>
+      <div class="sheet-body install-body">
+        <p><b>安装后全屏横屏游玩，从桌面直接打开。</b></p>
+        <ul>
+          <li><b>Android：</b>浏览器菜单 →「安装应用」或「添加到主屏幕」。</li>
+          <li><b>iPhone / iPad：</b>Safari 点底部分享 →「添加到主屏幕」。</li>
+          <li><b>电脑 Chrome / Edge：</b>点地址栏右侧的安装图标。</li>
+        </ul>
+        <p class="install-note">离线说明：打开过一次后，剧情页面与已加载画面可离线打开；角色配音需要联网播放。</p>
+      </div>
+      <div class="sheet-foot"><button class="btn red" id="installClose">知道了</button></div>
+    </div>
+  </div>
+
   <div class="cg-lightbox hidden" id="cgLightbox"><img id="cgLightImg" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JwzJbxsrjoU4ruxAg7qchOQznbg" alt=""></div>
+</div>
+
+<div id="rotateGate" role="alertdialog" aria-modal="true" aria-labelledby="rgTitle" aria-hidden="true">
+  <div class="rg-inner">
+    <div class="rg-phone" aria-hidden="true"></div>
+    <div class="rg-tag">LANDSCAPE ONLY</div>
+    <h2 class="rg-title" id="rgTitle">请横屏游玩</h2>
+    <p class="rg-desc">本作仅支持手机横屏显示。<br>请把手机横过来，或打开系统的自动旋转。</p>
+  </div>
 </div>
 
 <script>
@@ -1855,10 +1941,10 @@ let autoOn = false, skipOn = false, cardOpen = false;
 let curLine = null;
 let curVoiceUrl = '';         // 当前台词对应的配音地址（无配音为空串）
 const frameEl = $('frame');
-let uiPaused = false, hiddenPaused = false;   // 弹窗打开 / 切后台时，暂停自动、快进与章节卡计时
+let uiPaused = false, hiddenPaused = false, orientPaused = false;   // 弹窗打开 / 切后台 / 手机竖屏旋转门：暂停自动、快进与章节卡计时
 let cardDeadline = 0, cardRemain = 3000;
 let _lastAutoSave = 0;
-function timerPaused(){ return uiPaused || hiddenPaused; }
+function timerPaused(){ return uiPaused || hiddenPaused || orientPaused; }
 
 function newState(){
   return {
@@ -2788,7 +2874,89 @@ function submitOmake(){
 /* ---------------------------------------------------------------
    16. 事件绑定
    --------------------------------------------------------------- */
+/* ---- v7：手机仅横屏 + PWA 安装 / Service Worker ---- */
+const orientMQ = (window.matchMedia ? window.matchMedia('(orientation: portrait) and (max-width: 920px) and (pointer: coarse)') : null);
+let _landscapeTried = false, deferredInstallPrompt = null;
+
+function syncOrientationGate(){
+  const locked = !!(orientMQ && orientMQ.matches);
+  const gate = $('rotateGate');
+  document.body.classList.toggle('rotate-locked', locked);
+  if (gate) gate.setAttribute('aria-hidden', locked ? 'false' : 'true');
+  if (locked === orientPaused) return;
+  orientPaused = locked;
+  syncTimerPause();                    // 暂停 / 恢复配音与自动、快进、章节卡计时
+  if (locked){
+    Audio.pause();                     // 竖屏时连 BGM / 音效一起静音
+  }else if (!document.hidden){
+    Audio.resume();
+  }
+}
+
+function lockLandscapeOnce(){
+  if (_landscapeTried || orientPaused) return;
+  try{
+    const touch = (navigator.maxTouchPoints || 0) > 0 || (window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
+    const phoneSized = Math.min(screen.width || 9999, screen.height || 9999) <= 640;
+    if (!touch || !phoneSized) return;
+    _landscapeTried = true;
+    const so = screen.orientation;
+    const lock = function(){
+      try{
+        const p = so && so.lock ? so.lock('landscape') : null;
+        if (p && p.catch) p.catch(function(){});
+      }catch(e){}
+    };
+    const standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+    if (document.fullscreenElement || standalone){ lock(); return; }
+    const el = document.documentElement;
+    if (el.requestFullscreen){
+      const p = el.requestFullscreen({ navigationUI: 'hide' });
+      if (p && p.then) p.then(lock).catch(function(){ lock(); });
+      else lock();
+    }else lock();
+  }catch(e){}
+}
+
+function isStandalonePWA(){
+  try{
+    if (navigator.standalone === true) return true;
+    if (!window.matchMedia) return false;
+    return window.matchMedia('(display-mode: standalone)').matches || window.matchMedia('(display-mode: fullscreen)').matches;
+  }catch(e){ return false; }
+}
+
+function refreshInstallUI(){
+  const btn = $('btnInstall');
+  if (!btn) return;
+  btn.hidden = !/^https?:$/i.test(location.protocol) || isStandalonePWA();
+}
+
+function promptPWAInstall(){
+  if (isStandalonePWA()) return;
+  if (deferredInstallPrompt){
+    const ev = deferredInstallPrompt;
+    deferredInstallPrompt = null;
+    try{
+      ev.prompt();
+      if (ev.userChoice && ev.userChoice.then) ev.userChoice.then(function(){ refreshInstallUI(); }).catch(function(){});
+    }catch(e){ openModal('modalInstall'); }
+  }else{
+    openModal('modalInstall');
+  }
+}
+
+function registerPWA(){
+  refreshInstallUI();
+  if ('serviceWorker' in navigator && /^https?:$/i.test(location.protocol)){
+    try{
+      navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(function(){});
+    }catch(e){}
+  }
+}
+
 function onAdvanceInput(){
+  if (orientPaused) return;
   if (!titleScreen.classList.contains('hidden')) return;
   if (!endingScreen.classList.contains('hidden') || !omakeScreen.classList.contains('hidden')) return;
   if (anyModalOpen()) return;
@@ -2809,6 +2977,25 @@ function trapTab(e){
 }
 
 function bindEvents(){
+  // v7：手机首次触摸标题页时尝试全屏并锁定横屏；安装入口与方向旋转门
+  const titleEl = $('titleScreen');
+  if (titleEl) titleEl.addEventListener('pointerdown', function(e){
+    if (e.target && e.target.closest && e.target.closest('#btnInstall')) return;
+    lockLandscapeOnce();
+  }, { passive: true });
+  const btnInstall = $('btnInstall');
+  if (btnInstall) btnInstall.addEventListener('click', function(e){ e.stopPropagation(); Audio.sfx('click'); promptPWAInstall(); });
+  const installClose = $('installClose');
+  if (installClose) installClose.addEventListener('click', function(){ closeModal('modalInstall'); });
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferredInstallPrompt = e; refreshInstallUI(); });
+  window.addEventListener('appinstalled', function(){ deferredInstallPrompt = null; refreshInstallUI(); });
+  if (orientMQ){
+    if (orientMQ.addEventListener) orientMQ.addEventListener('change', syncOrientationGate);
+    else if (orientMQ.addListener) orientMQ.addListener(syncOrientationGate);
+  }
+  window.addEventListener('orientationchange', function(){ setTimeout(syncOrientationGate, 90); });
+  window.addEventListener('resize', function(){ syncOrientationGate(); });
+
   // 标题菜单
   $('btnStart').addEventListener('click', function(){
     Audio.unlock(); Audio.sfx('select');
@@ -2961,6 +3148,7 @@ function bindEvents(){
 
   // 键盘
   window.addEventListener('keydown', function(e){
+    if (orientPaused) return;
     const key = e.key;
     const lb = $('cgLightbox');
     if (lb && !lb.classList.contains('hidden')){
@@ -3026,7 +3214,7 @@ function bindEvents(){
     }else{
       hiddenPaused = false;
       syncTimerPause();
-      Audio.resume();
+      if (!orientPaused) Audio.resume();
     }
   });
   window.addEventListener('pagehide', function(){
@@ -3045,9 +3233,11 @@ function bindEvents(){
   META.cgs['cg_title'] = 1;
   bgFront = elBgA;
   bindEvents();
+  syncOrientationGate();
   applyAudioSettings();
   Audio.setMood('warm');      // 预设标题曲：用户第一次点页面解锁音频后立刻有音乐
   refreshTitle();
+  registerPWA();
   console.log('《第一题选C》 ready · PROGRAM ops:', PROG.length, '· hearts max:', HEART_MAX);
 })();
 </script>
