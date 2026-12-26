@@ -8,9 +8,6 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="第一题选C">
-<meta name="screen-orientation" content="landscape">
-<meta name="x5-orientation" content="landscape">
-<meta name="x5-fullscreen" content="true">
 <title>第一题选C · 高中那帮人·曹宇航</title>
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
@@ -576,30 +573,11 @@ button, a, input, label, .opt, .ts-btn, .qbtn, .hud-pill, .icon-btn{touch-action
 }
 
 /* ============================================================
-   v8：手机竖屏也直接横屏显示（无检测拦截、无旋转引导）
-   - 物理竖屏的触屏手机/平板：把 #app 设为逻辑横屏画布（宽=视口高，高=视口宽）并顺时针旋转 90°
-   - 所有 vw/vh 已改为 --u/--uh 逻辑画布单位；@container app 让横屏布局规则按逻辑宽高生效
-   - 物理横屏时该媒体查询不匹配，自动恢复普通全屏横屏
+   v8：手机竖屏直接以竖排布局显示横屏内容（不旋转、不拦截、不强制转横屏）
+   - 竖屏手机：沿用竖屏容器布局（舞台在上、对话框在下；标题竖排菜单），正常竖着玩
+   - 横屏手机：命中 @container app 矮横屏全屏布局，铺满显示
+   - 桌面端：保持原桌面布局
    ============================================================ */
-@media (orientation: portrait) and (max-width: 920px) and (pointer: coarse){
-  html,body{background:#070d1c}
-  #app{
-    --u:1vh;--uh:1vw;
-    --sat:env(safe-area-inset-right);
-    --sar:env(safe-area-inset-bottom);
-    --sab:env(safe-area-inset-left);
-    --sal:env(safe-area-inset-top);
-    inset:auto;
-    left:50%;top:50%;
-    width:calc(100 * var(--u));
-    height:calc(100 * var(--uh));
-    transform:translate(-50%,-50%) rotate(90deg);
-    transform-origin:50% 50%;
-  }
-  @supports (height:100dvh){
-    #app{--u:1dvh;width:calc(100 * var(--u))}
-  }
-}
 
 </style>
 </head>
@@ -861,7 +839,7 @@ button, a, input, label, .opt, .ts-btn, .qbtn, .hud-pill, .icon-btn{touch-action
     <div class="sheet" style="width:min(480px,92vw)">
       <div class="sheet-head"><div class="sheet-title">安装到桌面<small>INSTALL APP</small></div><button class="sheet-close" data-close>×</button></div>
       <div class="sheet-body install-body">
-        <p><b>安装后全屏横屏游玩，从桌面直接打开。</b></p>
+        <p><b>安装后全屏游玩，横屏竖屏都能直接打开。</b></p>
         <ul>
           <li><b>Android：</b>浏览器菜单 →「安装应用」或「添加到主屏幕」。</li>
           <li><b>iPhone / iPad：</b>Safari 点底部分享 →「添加到主屏幕」。</li>
@@ -2876,33 +2854,8 @@ function submitOmake(){
 /* ---------------------------------------------------------------
    16. 事件绑定
    --------------------------------------------------------------- */
-/* ---- v8：手机竖屏也直接横屏显示（CSS 强制旋转，不做方向检测拦截）；PWA 安装 / Service Worker ---- */
-let _landscapeTried = false, deferredInstallPrompt = null;
-
-function lockLandscapeOnce(){
-  if (_landscapeTried) return;
-  try{
-    const touch = (navigator.maxTouchPoints || 0) > 0 || (window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
-    const phoneSized = Math.min(screen.width || 9999, screen.height || 9999) <= 640;
-    if (!touch || !phoneSized) return;
-    _landscapeTried = true;
-    const so = screen.orientation;
-    const lock = function(){
-      try{
-        const p = so && so.lock ? so.lock('landscape') : null;
-        if (p && p.catch) p.catch(function(){});
-      }catch(e){}
-    };
-    const standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
-    if (document.fullscreenElement || standalone){ lock(); return; }
-    const el = document.documentElement;
-    if (el.requestFullscreen){
-      const p = el.requestFullscreen({ navigationUI: 'hide' });
-      if (p && p.then) p.then(lock).catch(function(){ lock(); });
-      else lock();
-    }else lock();
-  }catch(e){}
-}
+/* ---- v8：手机竖屏直接以竖排布局显示（不旋转、不强制转横屏）；PWA 安装 / Service Worker ---- */
+let deferredInstallPrompt = null;
 
 function isStandalonePWA(){
   try{
@@ -2962,12 +2915,7 @@ function trapTab(e){
 }
 
 function bindEvents(){
-  // v8：手机竖屏也直接横屏显示（CSS 旋转逻辑画布）；首次触摸标题页时尝试全屏并锁定横屏；安装入口
-  const titleEl = $('titleScreen');
-  if (titleEl) titleEl.addEventListener('pointerdown', function(e){
-    if (e.target && e.target.closest && e.target.closest('#btnInstall')) return;
-    lockLandscapeOnce();
-  }, { passive: true });
+  // v8：手机竖屏直接竖排显示（不强制转横屏）；PWA 安装入口
   const btnInstall = $('btnInstall');
   if (btnInstall) btnInstall.addEventListener('click', function(e){ e.stopPropagation(); Audio.sfx('click'); promptPWAInstall(); });
   const installClose = $('installClose');
