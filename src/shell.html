@@ -4,7 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0c152b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="第一题选C">
+<meta name="screen-orientation" content="landscape">
+<meta name="x5-orientation" content="landscape">
+<meta name="x5-fullscreen" content="true">
 <title>第一题选C · 高中那帮人·曹宇航</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c8442e'/%3E%3Ctext x='32' y='47' font-size='44' text-anchor='middle' fill='%23fffdf7' font-family='serif' font-weight='700'%3EC%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://miaoda.feishu.cn">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Ma+Shan+Zheng&display=swap">
@@ -47,7 +56,10 @@
       </nav>
     </div>
     <div class="ts-foot">
-      <span id="tsProgress">结局 0/3 · 线索 0/8</span>
+      <div class="ts-foot-l">
+        <span id="tsProgress">结局 0/3 · 线索 0/8</span>
+        <button class="ts-install" id="btnInstall" type="button" hidden>安装到桌面</button>
+      </div>
       <span class="ts-credit">改编自抖音 @愿山海可平《高中那帮人·曹宇航》上/下集 · 非官方同人互动改编</span>
     </div>
   </section>
@@ -237,7 +249,32 @@
     </div>
   </div>
 
+  <div class="modal" id="modalInstall">
+    <div class="sheet" style="width:min(480px,92vw)">
+      <div class="sheet-head"><div class="sheet-title">安装到桌面<small>INSTALL APP</small></div><button class="sheet-close" data-close>×</button></div>
+      <div class="sheet-body install-body">
+        <p><b>安装后全屏横屏游玩，从桌面直接打开。</b></p>
+        <ul>
+          <li><b>Android：</b>浏览器菜单 →「安装应用」或「添加到主屏幕」。</li>
+          <li><b>iPhone / iPad：</b>Safari 点底部分享 →「添加到主屏幕」。</li>
+          <li><b>电脑 Chrome / Edge：</b>点地址栏右侧的安装图标。</li>
+        </ul>
+        <p class="install-note">离线说明：打开过一次后，剧情页面与已加载画面可离线打开；角色配音需要联网播放。</p>
+      </div>
+      <div class="sheet-foot"><button class="btn red" id="installClose">知道了</button></div>
+    </div>
+  </div>
+
   <div class="cg-lightbox hidden" id="cgLightbox"><img id="cgLightImg" src="{{ASSET:cg_title.jpg}}" alt=""></div>
+</div>
+
+<div id="rotateGate" role="alertdialog" aria-modal="true" aria-labelledby="rgTitle" aria-hidden="true">
+  <div class="rg-inner">
+    <div class="rg-phone" aria-hidden="true"></div>
+    <div class="rg-tag">LANDSCAPE ONLY</div>
+    <h2 class="rg-title" id="rgTitle">请横屏游玩</h2>
+    <p class="rg-desc">本作仅支持手机横屏显示。<br>请把手机横过来，或打开系统的自动旋转。</p>
+  </div>
 </div>
 
 <script>
