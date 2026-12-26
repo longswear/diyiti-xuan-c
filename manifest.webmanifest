@@ -1,7 +1,7 @@
 {
   "name": "第一题选C · 高中那帮人·曹宇航",
   "short_name": "第一题选C",
-  "description": "高三、第一考场与第二十一考场之间，一道“第一题选C”的选择题，串起两个人和两年半的青春。全角色与旁白配音互动故事，仅支持手机横屏。",
+  "description": "高三、第一考场与第二十一考场之间，一道“第一题选C”的选择题，串起两个人和两年半的青春。全角色与旁白配音互动故事，手机竖屏直接竖排显示，无需强制转横屏。",
   "lang": "zh-CN",
   "dir": "ltr",
   "id": "./",
@@ -9,7 +9,7 @@
   "scope": "./",
   "display": "standalone",
   "display_override": ["standalone", "fullscreen", "minimal-ui"],
-  "orientation": "landscape",
+  "orientation": "any",
   "background_color": "#0c152b",
   "theme_color": "#0c152b",
   "categories": ["games", "entertainment"],
