@@ -78,7 +78,16 @@ img{user-select:none;-webkit-user-drag:none}
 .ts-btn.primary:hover{background:linear-gradient(180deg,#d25a4b,#b33c31)}
 .ts-foot{position:absolute;left:clamp(22px,5vw,72px);right:clamp(22px,5vw,72px);bottom:clamp(14px,2.4vh,26px);
   display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#9fb2d6;font-size:clamp(10.5px,1vw,13px);letter-spacing:.04em}
+.ts-foot-l{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 #tsProgress{color:#e7c98d;font-weight:600;letter-spacing:.08em}
+.ts-install{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;
+  border:1px solid rgba(224,166,74,.55);background:rgba(12,22,46,.55);color:#ffe1a6;
+  font-size:11.5px;font-weight:700;letter-spacing:.08em;cursor:pointer;backdrop-filter:blur(4px);
+  transition:background .15s ease,color .15s ease,transform .15s ease}
+.ts-install::before{content:"";width:6px;height:6px;border-radius:50%;background:#e7c98d;box-shadow:0 0 0 3px rgba(231,201,141,.16)}
+.ts-install:hover{background:rgba(224,166,74,.24);color:#fff6e2;transform:translateY(-1px)}
+.ts-install:active{transform:translateY(0)}
+.ts-install[hidden]{display:none !important}
 
 @media (max-aspect-ratio: 1/1), (max-width: 720px){
   .ts-inner{justify-content:flex-end;padding-bottom:clamp(78px,13vh,120px)}
@@ -519,4 +528,44 @@ button, a, input, label, .opt, .ts-btn, .qbtn, .hud-pill, .icon-btn{touch-action
   .ts-sub{font-size:15px}
   .ts-menu{margin-top:8px;gap:6px}
   .ts-btn{font-size:13px;padding:6px 10px}
+}
+
+/* ============================================================
+   v7：手机仅横屏（竖屏旋转引导）+ PWA 安装引导
+   ============================================================ */
+#rotateGate{display:none}
+body.rotate-locked{overflow:hidden;background:#0c152b}
+body.rotate-locked #app{display:none !important}
+body.rotate-locked #rotateGate{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;
+  padding:max(24px,env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(24px,env(safe-area-inset-left));
+  background:radial-gradient(760px 520px at 50% 22%, #26375f 0%, #0c152b 62%, #070d1c 100%);
+  color:#f8f2e2;text-align:center}
+.rg-inner{max-width:340px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.rg-phone{position:relative;width:58px;height:102px;border:3px solid #f6ead0;border-radius:13px;
+  box-shadow:0 0 0 7px rgba(246,234,208,.07),0 14px 28px rgba(0,0,0,.35);
+  animation:rgTilt 2.8s ease-in-out infinite;transform-origin:50% 50%}
+.rg-phone::before{content:"";position:absolute;left:50%;top:7px;width:18px;height:3px;border-radius:2px;background:rgba(246,234,208,.65);transform:translateX(-50%)}
+.rg-phone::after{content:"C";position:absolute;left:0;right:0;top:18px;bottom:8px;display:flex;align-items:center;justify-content:center;
+  font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:42px;color:#ff7461;line-height:1}
+@keyframes rgTilt{
+  0%,16%{transform:rotate(0deg)}
+  52%,84%{transform:rotate(-90deg)}
+  100%{transform:rotate(-90deg)}
+}
+.rg-tag{display:inline-flex;align-items:center;gap:8px;padding:5px 13px;border:1px solid rgba(224,166,74,.55);border-radius:999px;
+  color:#e7c98d;font-size:11px;font-weight:700;letter-spacing:.16em}
+.rg-title{font-family:var(--font-hand);font-weight:400;font-size:clamp(28px,8vw,36px);line-height:1.25;margin:2px 0 0;letter-spacing:.08em;color:#fbf6e8;
+  text-shadow:0 3px 0 rgba(12,20,42,.5)}
+.rg-desc{margin:0;color:#b9c8e6;font-size:13.5px;line-height:1.9;letter-spacing:.03em}
+@media (prefers-reduced-motion: reduce){ .rg-phone{animation:none;transform:rotate(-90deg)} }
+
+.install-body p{margin:4px 0 8px;font-size:14.5px;line-height:1.8;color:#2a3c66}
+.install-body ul{margin:6px 0 10px;padding-left:20px;color:#2a3c66;font-size:14px;line-height:1.9}
+.install-body li{margin:2px 0}
+.install-body .install-note{margin:10px 0 2px;padding:9px 12px;border-radius:10px;background:rgba(28,47,94,.07);
+  color:#5c6d92;font-size:12.5px;line-height:1.75}
+@media (max-height: 500px) and (orientation: landscape){
+  .ts-foot-l{gap:8px}
+  .ts-install{font-size:9.5px;padding:3px 8px;gap:4px}
+  .ts-install::before{width:5px;height:5px}
 }
