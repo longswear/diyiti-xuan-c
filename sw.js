@@ -5,7 +5,7 @@
    - 跨域图片 / 字体（CG、背景、立绘、字体 CSS）：运行时缓存，最多保留 120 条
    - 音频（含 Range 请求）：不拦截，交给浏览器与网络处理（配音需联网）
 */
-const VERSION = 'v8.1';
+const VERSION = 'v9.1';
 const SHELL_CACHE = 'diyiti-c-shell-' + VERSION;
 const RUNTIME_CACHE = 'diyiti-c-runtime-' + VERSION;
 const SHELL_ASSETS = [
