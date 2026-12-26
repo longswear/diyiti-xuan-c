@@ -51,7 +51,7 @@ img{user-select:none;-webkit-user-drag:none}
   --u:1vw;--uh:1vh;
   --sat:env(safe-area-inset-top);--sar:env(safe-area-inset-right);--sab:env(safe-area-inset-bottom);--sal:env(safe-area-inset-left);
   container:app / size}
-@supports (height:100dvh){ #app{--uh:1dvh} }
+@supports (height:100svh){ #app{--uh:1svh} }
 
 /* ---------- 通用：纸片/按钮 ---------- */
 .paper-chip{
@@ -573,14 +573,16 @@ button, a, input, label, .opt, .ts-btn, .qbtn, .hud-pill, .icon-btn{touch-action
 }
 
 /* ============================================================
-   v9：手机竖屏时整幅横屏画面侧转展示（无检测拦截、无旋转门、不强制改设备方向）
+   v10：手机竖屏时整幅横屏画面侧转展示 + 移动端防闪烁稳定化
    - 物理竖屏的触屏手机：把 #app 设为逻辑横屏画布（宽=视口高，高=视口宽）并顺时针旋转 90°
      → 标题、CG 背景、立绘、对话框、选项全部按横屏原比例完整显示，图片不再被竖屏裁切
-   - 所有 vw/vh 已改为 --u/--uh 逻辑画布单位；@container app 让横屏布局规则按逻辑宽高生效
+   - 画布尺寸改用稳定的 svh（小视口单位，忽略地址栏/工具栏伸缩），避免游玩中动态视口变化引起整页重排闪烁
+   - 旋转画布固定为独立 GPU 合成层；侧转模式下关闭 backdrop-filter、立绘滤镜、透明度过渡与无限循环动画，
+     避免移动端浏览器/WebView 在 3D 旋转层里反复重建图层导致照片与对话框“一闪一闪”
    - 物理横屏时该媒体查询不匹配，自动恢复普通正向全屏横屏；桌面端不受影响
    ============================================================ */
 @media (orientation: portrait) and (max-width: 920px) and (pointer: coarse){
-  html,body{background:#070d1c}
+  html,body{background:#070d1c;overscroll-behavior:none}
   #app{
     --u:1vh;--uh:1vw;
     --sat:env(safe-area-inset-right);
@@ -591,12 +593,37 @@ button, a, input, label, .opt, .ts-btn, .qbtn, .hud-pill, .icon-btn{touch-action
     left:50%;top:50%;
     width:calc(100 * var(--u));
     height:calc(100 * var(--uh));
-    transform:translate(-50%,-50%) rotate(90deg);
+    -webkit-transform:translate3d(-50%,-50%,0) rotate(90deg);
+    transform:translate3d(-50%,-50%,0) rotate(90deg);
+    -webkit-transform-origin:50% 50%;
     transform-origin:50% 50%;
+    -webkit-backface-visibility:hidden;
+    backface-visibility:hidden;
+    will-change:transform;
+    isolation:isolate;
   }
-  @supports (height:100dvh){
-    #app{--u:1dvh;width:calc(100 * var(--u))}
+  @supports (height:100svh){
+    #app{--u:1svh;width:calc(100 * var(--u))}
   }
+  /* 关闭半透明毛玻璃：部分手机 GPU 在旋转层下会周期性闪白 */
+  #app *{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+  #chapterTag,.hud-pill,.icon-btn{background-color:rgba(10,18,38,.9)!important}
+  .qbtn{background-color:rgba(12,22,46,.92)!important}
+  .ts-install{background-color:rgba(10,18,38,.84)!important}
+  /* 立绘不再逐句做缩放/调色滤镜过渡，只保留轻微明暗变化 */
+  .sprite{-webkit-filter:none!important;filter:none!important;will-change:auto!important;transition:opacity .18s ease!important;
+    -webkit-backface-visibility:hidden;backface-visibility:hidden}
+  .sprite.dim{-webkit-filter:none!important;filter:none!important;opacity:.8}
+  #spL.active,#spR.active{transform:none}
+  /* 背景图、CG 与对话框不再走透明度淡入淡出，直接整幅切换，避免闪黑/闪白 */
+  .bg-img{transition:none!important;-webkit-backface-visibility:hidden;backface-visibility:hidden}
+  #cgLayer{transition:none!important}
+  #cgLayer img{-webkit-backface-visibility:hidden;backface-visibility:hidden}
+  #dialogue{transition:none!important;-webkit-backface-visibility:hidden;backface-visibility:hidden}
+  #scene{-webkit-backface-visibility:hidden;backface-visibility:hidden}
+  /* 关闭持续重绘的循环动画（下一句指示三角、心动值弹跳） */
+  #nextInd .tri{animation:none!important;opacity:.85}
+  #heartPill.bump{animation:none!important}
 }
 
 </style>
