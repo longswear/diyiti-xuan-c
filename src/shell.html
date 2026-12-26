@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c152b">
+<title>第一题选C · 高中那帮人·曹宇航</title>
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Ma+Shan+Zheng&display=swap">
+<style>
+{{CSS}}
+</style>
+</head>
+<body>
+<!-- 素材池：所有图片在这里以真实 src 出现，既做静态扫描也做预加载 -->
+<div id="assetPool" hidden aria-hidden="true">
+{{ASSET_POOL}}
+</div>
+
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 20.7l-1.45-1.32C5.4 14.7 2 11.6 2 7.9 2 5 4.2 2.8 7 2.8c1.6 0 3.1.74 4 1.9.9-1.16 2.4-1.9 4-1.9 2.8 0 5 2.2 5 5.1 0 3.7-3.4 6.8-8.55 11.48L12 20.7z"/></symbol>
+  <symbol id="i-clue" viewBox="0 0 24 24"><path fill="currentColor" d="M6 2h9l5 5v15H6V2zm8 1.5V8h4.5L14 3.5zM8.5 12h7v1.6h-7V12zm0 3.4h7v1.6h-7v-1.6zm0-6.8h3v1.6h-3V8.6z"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><path fill="currentColor" d="M19.4 13a7.8 7.8 0 000-2l2-1.6-2-3.4-2.4 1a7.6 7.6 0 00-1.7-1L15 3h-4l-.3 2.6a7.6 7.6 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7.8 7.8 0 000 2l-2 1.6 2 3.4 2.4-1a7.6 7.6 0 001.7 1L11 21h4l.3-2.6a7.6 7.6 0 001.7-1l2.4 1 2-3.4-2-1.6zM13 15.5a3.5 3.5 0 110-7 3.5 3.5 0 010 7z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path fill="currentColor" d="M4 6h16v2H4V6zm0 5h16v2H4v-2zm0 5h16v2H4v-2z"/></symbol>
+</svg>
+
+<div id="app">
+
+  <!-- ======================= 标题画面 ======================= -->
+  <section id="titleScreen">
+    <img class="ts-bg" src="{{ASSET:cg_title.jpg}}" alt="第一题选C 主视觉">
+    <div class="ts-veil"></div>
+    <div class="ts-inner">
+      <div class="ts-eyebrow">高中那帮人 · 曹宇航 篇</div>
+      <h1 class="ts-logo">第一题选<span class="c">C</span></h1>
+      <div class="ts-sub">“别怕，抄我的。”</div>
+      <div class="ts-quote">我追了整整两年，眼看就剩一个屋了。</div>
+      <nav class="ts-menu">
+        <button class="ts-btn primary" id="btnStart">开始新游戏<span>START</span></button>
+        <button class="ts-btn" id="btnContinue">继续游戏<span>CONTINUE</span></button>
+        <button class="ts-btn" id="btnLoad">读取存档<span>LOAD</span></button>
+        <button class="ts-btn" id="btnChapters">章节选择<span>CHAPTERS</span></button>
+        <button class="ts-btn" id="btnGallery">收藏室<span>GALLERY</span></button>
+        <button class="ts-btn" id="btnOmake" hidden>番外 · 最后一题<span>EXTRA</span></button>
+        <button class="ts-btn" id="btnSettings">设置<span>SETTINGS</span></button>
+      </nav>
+    </div>
+    <div class="ts-foot">
+      <span id="tsProgress">结局 0/3 · 线索 0/8</span>
+      <span class="ts-credit">改编自抖音 @愿山海可平《高中那帮人·曹宇航》上/下集 · 非官方同人互动改编</span>
+    </div>
+  </section>
+
+  <!-- ======================= 游戏画面 ======================= -->
+  <section id="gameScreen" class="hidden">
+    <div id="frame">
+      <div id="scene">
+        <img class="bg-img" id="bgA" src="{{ASSET:bg_examroom.jpg}}" alt="">
+        <img class="bg-img" id="bgB" src="{{ASSET:bg_corridor.jpg}}" alt="">
+        <div id="sprites">
+          <img class="sprite off" id="spL" src="{{ASSET:spr_cy_normal.webp}}" alt="">
+          <img class="sprite off" id="spR" src="{{ASSET:spr_fs_normal.webp}}" alt="">
+        </div>
+        <div id="cgLayer"><img id="cgImg" src="{{ASSET:cg_title.jpg}}" alt=""></div>
+
+        <div id="topbar">
+          <div id="chapterTag"><span class="cno">序章</span><span class="ctitle">塑料袋</span></div>
+          <div class="hud-right">
+            <div class="hud-pill" id="heartPill" title="心动值">
+              <div class="heart-bg" id="heartBg"></div>
+              <svg class="ic" style="color:#ff8b78"><use href="#i-heart"/></svg>
+              <span class="lbl">心动</span><span id="heartVal">0</span>
+            </div>
+            <button class="hud-pill clickable" id="evPill" title="证据袋">
+              <svg class="ic" style="color:#a9c4f5"><use href="#i-clue"/></svg>
+              <span class="lbl">线索</span><span class="cnt" id="evCnt">0/8</span>
+            </button>
+            <button class="icon-btn" id="btnMenu" title="菜单">
+              <svg class="ic" width="15" height="15"><use href="#i-menu"/></svg><span class="ilbl">菜单</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="choiceLayer"><div class="choice-box" id="choiceBox"></div></div>
+        <div id="toastLayer"></div>
+      </div>
+
+      <div id="dialogue">
+        <div id="quickbar">
+          <button class="qbtn" id="qAuto" title="自动播放">自动</button>
+          <button class="qbtn" id="qSkip" title="快进">快进</button>
+          <button class="qbtn" id="qVoice" title="重听当前台词" hidden>重听</button>
+          <button class="qbtn" id="qHist" title="历史记录">历史</button>
+        </div>
+        <div id="speaker" data-who=""></div>
+        <div id="dtext"></div>
+        <div id="nextInd"><span>点击 / 空格 继续</span><span class="tri"></span></div>
+      </div>
+
+      <!-- 章节卡 -->
+      <div id="chapterCard">
+        <div class="cc-inner">
+          <div class="cc-no" id="ccNo">序章</div>
+          <h2 class="cc-title" id="ccTitle">塑料袋</h2>
+          <p class="cc-quote" id="ccQuote"></p>
+          <div class="cc-hint">点击继续</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= 结局画面 ======================= -->
+  <section id="endingScreen" class="hidden">
+    <img class="end-bg" id="endBg" src="{{ASSET:cg_wedding.jpg}}" alt="">
+    <div class="end-veil"></div>
+    <div class="end-inner">
+      <div class="end-no" id="endNo">TRUE END</div>
+      <h2 class="end-title" id="endTitle">这回对了</h2>
+      <div class="end-sub" id="endSub"></div>
+      <div class="end-text" id="endText"></div>
+      <div class="end-stats" id="endStats"></div>
+      <div class="end-btns" id="endBtns"></div>
+    </div>
+  </section>
+
+  <!-- ======================= 番外：最后一题 ======================= -->
+  <section id="omakeScreen" class="hidden">
+    <div class="exam-paper">
+      <div class="exam-head">2026 年普通高等学校招生全国统一考试（心动卷）<small>附加题 · 满分 4 分 · 本题为多选题</small></div>
+      <h2 class="om-title">最后一题，可以多选。</h2>
+      <div class="om-sub">请选出你想带走的全部选项，然后交卷。</div>
+      <label class="om-opt"><input type="checkbox" value="A"><span class="box">✓</span><span class="obadge">A</span><span class="om-ico">♥</span><span class="om-body"><b>点赞</b><small>给他那件破了洞的毛衣</small></span></label>
+      <label class="om-opt"><input type="checkbox" value="B"><span class="box">✓</span><span class="obadge">B</span><span class="om-ico">＋</span><span class="om-body"><b>关注</b><small>下集不迷路</small></span></label>
+      <label class="om-opt"><input type="checkbox" value="C"><span class="box">✓</span><span class="obadge">C</span><span class="om-ico">➦</span><span class="om-body"><b>分享</b><small>发给你高中那会儿的同桌</small></span></label>
+      <label class="om-opt"><input type="checkbox" value="D"><span class="box">✓</span><span class="obadge">D</span><span class="om-ico">🥞</span><span class="om-body"><b>去楼下买个煎饼</b><small>记得加两根肠——七块那个</small></span></label>
+      <p class="om-tip">“别怕，抄我的，全选。”</p>
+      <div class="om-btns">
+        <button class="btn red" id="omSubmit">交 卷</button>
+        <button class="btn ghost" id="omBack">回到标题</button>
+      </div>
+      <div id="omResult"></div>
+    </div>
+  </section>
+
+  <!-- ======================= 弹窗们 ======================= -->
+  <div class="modal" id="modalMenu">
+    <div class="sheet">
+      <div class="sheet-head"><div class="sheet-title">菜单<small>MENU</small></div><button class="sheet-close" data-close>×</button></div>
+      <div class="sheet-body">
+        <div class="menu-grid">
+          <button class="menu-item" id="mResume"><b>继续阅读</b><span>回到故事里，看看她还在不在。</span></button>
+          <button class="menu-item" id="mHistory"><b>历史记录</b><span>翻一翻刚才说过的话。</span></button>
+          <button class="menu-item" id="mSave"><b>存档</b><span>把这一刻夹进书里。</span></button>
+          <button class="menu-item" id="mLoad"><b>读档</b><span>回到之前存下的某个瞬间。</span></button>
+          <button class="menu-item" id="mEvidence"><b>证据袋</b><span>这两年半里攒下的小纸条。</span></button>
+          <button class="menu-item" id="mSettings"><b>设置</b><span>文字速度、自动播放、音量。</span></button>
+          <button class="menu-item wide" id="mTitle"><b>回到标题画面</b><span>进度会自动存进「继续游戏」，手动存档不受影响。</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="modalSave">
+    <div class="sheet">
+      <div class="sheet-head"><div class="sheet-title" id="saveTitle">存档<small>SAVE</small></div><button class="sheet-close" data-close>×</button></div>
+      <div class="sheet-body"><div class="save-slots" id="saveSlots"></div></div>
+      <div class="sheet-foot"><span id="saveHint" style="font-size:12px;color:#7b88a8"></span></div>
+    </div>
+  </div>
+
+  <div class="modal" id="modalHistory">
+    <div class="sheet">
+      <div class="sheet-head"><div class="sheet-title">历史记录<small>BACKLOG</small></div><button class="sheet-close" data-close>×</button></div>
+      <div class="sheet-body"><div class="hist-list" id="histList"></div></div>
+    </div>
+  </div>
+
+  <div class="modal" id="modalEvidence">
+    <div class="sheet">
+      <div class="sheet-head"><div class="sheet-title">证据袋<small id="evTitleSm">EVIDENCE</small></div><button class="sheet-close" data-close>×</button></div>
+      <div class="sheet-body"><div class="ev-grid" id="evGrid"></div><p class="ev-note" id="evNote"></p></div>
+    </div>
+  </div>
+
+  <div class="modal" id="modalSettings">
+    <div class="sheet">
+      <div class="sheet-head"><div class="sheet-title">设置<small>SETTINGS</small></div><button class="sheet-close" data-close>×</button></div>
+      <div class="sheet-body">
+        <div class="set-row"><label>文字速度<small>每一行字蹦出来的快慢</small></label>
+          <div class="set-ctrl"><input type="range" id="setTextSpeed" min="0" max="4" step="1"><span class="val" id="valTextSpeed"></span></div></div>
+        <div class="set-row"><label>自动播放速度<small>每句话停多久再翻下一页</small></label>
+          <div class="set-ctrl"><input type="range" id="setAutoSpeed" min="0" max="4" step="1"><span class="val" id="valAutoSpeed"></span></div></div>
+        <div class="set-row"><label>音乐音量<small>背景钢琴曲</small></label>
+          <div class="set-ctrl"><input type="range" id="setBgmVol" min="0" max="100" step="5"><span class="val" id="valBgmVol"></span></div></div>
+        <div class="set-row"><label>音效音量<small>点击、心动、线索提示音</small></label>
+          <div class="set-ctrl"><input type="range" id="setSfxVol" min="0" max="100" step="5"><span class="val" id="valSfxVol"></span></div></div>
+        <div class="set-row"><label>角色配音<small>六位角色各有专属声音；关掉后只保留音乐和音效</small></label>
+          <div class="set-ctrl" style="width:auto"><div class="seg" id="segVoice"><button data-v="0">关</button><button data-v="1">开</button></div></div></div>
+        <div class="set-row"><label>配音音量<small>角色说话的声音大小</small></label>
+          <div class="set-ctrl"><input type="range" id="setVoiceVol" min="0" max="100" step="5"><span class="val" id="valVoiceVol"></span></div></div>
+        <div class="set-row"><label>快进时跳过已读<small>开启后只快进看过的段落，碰到没读过的会自动停下</small></label>
+          <div class="set-ctrl" style="width:auto"><div class="seg" id="segSkipSeen"><button data-v="0">关</button><button data-v="1">开</button></div></div></div>
+        <div class="set-row"><label>纯净模式<small>隐藏加减心动值的飘字提示，专心看剧情</small></label>
+          <div class="set-ctrl" style="width:auto"><div class="seg" id="segClean"><button data-v="0">关</button><button data-v="1">开</button></div></div></div>
+        <div class="danger">
+          <span>清空本机的存档、结局与线索记录</span>
+          <button class="btn ghost small" id="btnResetAll">清空全部记录</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="modalChapters">
+    <div class="sheet">
+      <div class="sheet-head"><div class="sheet-title">章节选择<small>CHAPTER SELECT</small></div><button class="sheet-close" data-close>×</button></div>
+      <div class="sheet-body"><div class="ch-list" id="chList"></div></div>
+    </div>
+  </div>
+
+  <div class="modal" id="modalGallery">
+    <div class="sheet">
+      <div class="sheet-head"><div class="sheet-title">收藏室<small>GALLERY</small></div><button class="sheet-close" data-close>×</button></div>
+      <div class="sheet-body">
+        <div class="gal-tabs"><button class="gal-tab on" data-tab="cg">CG 回忆</button><button class="gal-tab" data-tab="end">结局图鉴</button></div>
+        <div id="galCg"><div class="cg-grid" id="cgGrid"></div></div>
+        <div id="galEnd" class="hidden"><div class="end-list" id="endList"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="modalConfirm">
+    <div class="sheet" style="width:min(440px,92vw)">
+      <div class="sheet-head"><div class="sheet-title">请确认<small>CONFIRM</small></div><button class="sheet-close" data-close>×</button></div>
+      <div class="sheet-body"><p id="confirmText" style="margin:4px 0 2px;font-size:14.5px;line-height:1.8;color:#2a3c66"></p></div>
+      <div class="sheet-foot"><button class="btn ghost" id="confirmNo">取消</button><button class="btn red" id="confirmOk">确定</button></div>
+    </div>
+  </div>
+
+  <div class="cg-lightbox hidden" id="cgLightbox"><img id="cgLightImg" src="{{ASSET:cg_title.jpg}}" alt=""></div>
+</div>
+
+<script>
+{{JS}}
+</script>
+</body>
+</html>
